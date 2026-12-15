@@ -1,0 +1,1987 @@
+CREATE DATABASE IF NOT EXISTS Shopspheredb;
+USE shopsphere_customer_insights;
+
+CREATE TABLE `Customers` (
+  `CustomerID` INT PRIMARY KEY,
+  `FirstName` VARCHAR(50),
+  `LastName` VARCHAR(50),
+  `Gender` VARCHAR(30),
+  `DateOfBirth` DATE NULL,
+  `City` VARCHAR(60),
+  `Region` VARCHAR(40),
+  `RegistrationDate` DATE,
+  `MembershipTier` VARCHAR(20),
+  `CustomerSegment` VARCHAR(30),
+  `CustomerStatus` VARCHAR(20)
+) ENGINE=InnoDB;
+
+INSERT INTO `Customers` (`CustomerID`, `FirstName`, `LastName`, `Gender`, `DateOfBirth`, `City`, `Region`, `RegistrationDate`, `MembershipTier`, `CustomerSegment`, `CustomerStatus`) VALUES (1, 'Normand', 'Warnock', 'Male', '2008-12-09', 'Ibadan', 'South West', '2024-07-13', 'Platinum', 'Frequent', 'At Risk');
+
+INSERT INTO `Customers` (`CustomerID`, `FirstName`, `LastName`, `Gender`, `DateOfBirth`, `City`, `Region`, `RegistrationDate`, `MembershipTier`, `CustomerSegment`, `CustomerStatus`) VALUES (2, 'Lorie', 'Rodenburgh', 'Female', '1992-10-02', 'Akure', 'South West', '2024-01-27', 'Gold', 'Occasional', 'At Risk');
+
+INSERT INTO `Customers` (`CustomerID`, `FirstName`, `LastName`, `Gender`, `DateOfBirth`, `City`, `Region`, `RegistrationDate`, `MembershipTier`, `CustomerSegment`, `CustomerStatus`) VALUES (3, 'Annabela', 'Newgrosh', 'Male', '2005-09-09', 'Lagos', 'South West', '2026-02-06', 'Platinum', 'High value', 'Active');
+
+INSERT INTO `Customers` (`CustomerID`, `FirstName`, `LastName`, `Gender`, `DateOfBirth`, `City`, `Region`, `RegistrationDate`, `MembershipTier`, `CustomerSegment`, `CustomerStatus`) VALUES (4, 'Berkley', 'Petrenko', 'Male', '2007-05-31', 'Abuja', 'North Central', '2026-05-27', 'Silver', 'One time', 'Active');
+
+INSERT INTO `Customers` (`CustomerID`, `FirstName`, `LastName`, `Gender`, `DateOfBirth`, `City`, `Region`, `RegistrationDate`, `MembershipTier`, `CustomerSegment`, `CustomerStatus`) VALUES (5, 'Thomas', 'Hellyer', 'Female', '1975-06-17', 'Port Harcourt', 'South South', '2025-07-20', 'Gold', 'Occasional', 'Inactive');
+
+INSERT INTO `Customers` (`CustomerID`, `FirstName`, `LastName`, `Gender`, `DateOfBirth`, `City`, `Region`, `RegistrationDate`, `MembershipTier`, `CustomerSegment`, `CustomerStatus`) VALUES (6, 'Gustavo', 'Camplin', 'Male', '1961-06-29', 'Kano', 'North West', '2024-01-09', 'Gold', 'Occasional', 'Inactive');
+
+INSERT INTO `Customers` (`CustomerID`, `FirstName`, `LastName`, `Gender`, `DateOfBirth`, `City`, `Region`, `RegistrationDate`, `MembershipTier`, `CustomerSegment`, `CustomerStatus`) VALUES (7, 'Alexandra', 'Keeffe', 'Female', '2005-02-26', 'Ibadan', 'South West', '2025-06-28', 'Platinum', 'High value', 'Active');
+
+INSERT INTO `Customers` (`CustomerID`, `FirstName`, `LastName`, `Gender`, `DateOfBirth`, `City`, `Region`, `RegistrationDate`, `MembershipTier`, `CustomerSegment`, `CustomerStatus`) VALUES (8, 'Mikkel', 'Hilldrop', 'Female', '1963-11-02', 'Ilorin', 'North Central', '2025-07-14', 'Silver', 'One time', 'Inactive');
+
+INSERT INTO `Customers` (`CustomerID`, `FirstName`, `LastName`, `Gender`, `DateOfBirth`, `City`, `Region`, `RegistrationDate`, `MembershipTier`, `CustomerSegment`, `CustomerStatus`) VALUES (9, 'Kellby', 'Kleinbaum', 'Female', '1972-03-16', 'Ilorin', 'North Central', '2025-02-11', 'Platinum', 'High value', 'Active');
+
+INSERT INTO `Customers` (`CustomerID`, `FirstName`, `LastName`, `Gender`, `DateOfBirth`, `City`, `Region`, `RegistrationDate`, `MembershipTier`, `CustomerSegment`, `CustomerStatus`) VALUES (10, 'Vitoria', 'Jaffray', 'Female', '2005-01-19', 'Ilorin', 'North Central', '2026-01-13', 'Platinum', 'Frequent', 'Active');
+
+INSERT INTO `Customers` (`CustomerID`, `FirstName`, `LastName`, `Gender`, `DateOfBirth`, `City`, `Region`, `RegistrationDate`, `MembershipTier`, `CustomerSegment`, `CustomerStatus`) VALUES (11, 'Guilbert', 'Mynott', 'Prefer not to say', '1980-05-29', 'Kano', 'North West', '2024-12-19', 'Gold', 'Occasional', 'Active');
+
+INSERT INTO `Customers` (`CustomerID`, `FirstName`, `LastName`, `Gender`, `DateOfBirth`, `City`, `Region`, `RegistrationDate`, `MembershipTier`, `CustomerSegment`, `CustomerStatus`) VALUES (12, 'Rickie', 'Kemsley', 'Female', '1984-10-05', 'Kano', 'North West', '2025-11-02', 'Platinum', 'Occasional', 'Active');
+
+INSERT INTO `Customers` (`CustomerID`, `FirstName`, `LastName`, `Gender`, `DateOfBirth`, `City`, `Region`, `RegistrationDate`, `MembershipTier`, `CustomerSegment`, `CustomerStatus`) VALUES (13, 'Belva', 'Lidgate', 'Female', '1980-05-13', 'Benin City', 'South South', '2025-05-11', 'Platinum', 'Frequent', 'At Risk');
+
+INSERT INTO `Customers` (`CustomerID`, `FirstName`, `LastName`, `Gender`, `DateOfBirth`, `City`, `Region`, `RegistrationDate`, `MembershipTier`, `CustomerSegment`, `CustomerStatus`) VALUES (14, 'Sayres', 'Sarra', 'Male', '1971-10-04', 'Benin City', 'South South', '2025-04-08', 'Gold', 'Frequent', 'Active');
+
+INSERT INTO `Customers` (`CustomerID`, `FirstName`, `LastName`, `Gender`, `DateOfBirth`, `City`, `Region`, `RegistrationDate`, `MembershipTier`, `CustomerSegment`, `CustomerStatus`) VALUES (15, 'Donnie', 'Fripp', 'Prefer not to say', '1990-02-11', 'Benin City', 'South South', '2024-02-26', 'Platinum', 'Occasional', 'At Risk');
+
+INSERT INTO `Customers` (`CustomerID`, `FirstName`, `LastName`, `Gender`, `DateOfBirth`, `City`, `Region`, `RegistrationDate`, `MembershipTier`, `CustomerSegment`, `CustomerStatus`) VALUES (16, 'Prudi', 'Kirstein', 'Prefer not to say', '1986-05-23', 'Benin City', 'South South', '2024-04-10', 'Gold', 'Occasional', 'Inactive');
+
+INSERT INTO `Customers` (`CustomerID`, `FirstName`, `LastName`, `Gender`, `DateOfBirth`, `City`, `Region`, `RegistrationDate`, `MembershipTier`, `CustomerSegment`, `CustomerStatus`) VALUES (17, 'Red', 'Juliano', 'Female', '1969-09-05', 'Ibadan', 'South West', '2024-05-04', 'Gold', 'Occasional', 'Inactive');
+
+INSERT INTO `Customers` (`CustomerID`, `FirstName`, `LastName`, `Gender`, `DateOfBirth`, `City`, `Region`, `RegistrationDate`, `MembershipTier`, `CustomerSegment`, `CustomerStatus`) VALUES (18, 'Rosamond', 'Rentenbeck', 'Prefer not to say', '1987-02-02', 'Kano', 'North West', '2024-09-13', 'Platinum', 'Frequent', 'Active');
+
+INSERT INTO `Customers` (`CustomerID`, `FirstName`, `LastName`, `Gender`, `DateOfBirth`, `City`, `Region`, `RegistrationDate`, `MembershipTier`, `CustomerSegment`, `CustomerStatus`) VALUES (19, 'Marius', 'Marquez', 'Female', '1969-10-25', 'Ibadan', 'South West', '2024-12-09', 'Platinum', 'High value', 'At Risk');
+
+INSERT INTO `Customers` (`CustomerID`, `FirstName`, `LastName`, `Gender`, `DateOfBirth`, `City`, `Region`, `RegistrationDate`, `MembershipTier`, `CustomerSegment`, `CustomerStatus`) VALUES (20, 'Lura', 'Kevane', 'Prefer not to say', NULL, 'Abuja', 'North Central', '2024-06-25', 'Silver', 'One time', 'At Risk');
+
+INSERT INTO `Customers` (`CustomerID`, `FirstName`, `LastName`, `Gender`, `DateOfBirth`, `City`, `Region`, `RegistrationDate`, `MembershipTier`, `CustomerSegment`, `CustomerStatus`) VALUES (21, 'Godwin', 'Fosserd', 'Prefer not to say', '1982-12-14', 'Ilorin', 'North Central', '2024-08-16', 'None', 'No purchase', 'Inactive');
+
+INSERT INTO `Customers` (`CustomerID`, `FirstName`, `LastName`, `Gender`, `DateOfBirth`, `City`, `Region`, `RegistrationDate`, `MembershipTier`, `CustomerSegment`, `CustomerStatus`) VALUES (22, 'Tootsie', 'de Amaya', 'Prefer not to say', '1982-01-01', 'Ilorin', 'North Central', '2024-09-10', 'Silver', 'One time', 'Inactive');
+
+INSERT INTO `Customers` (`CustomerID`, `FirstName`, `LastName`, `Gender`, `DateOfBirth`, `City`, `Region`, `RegistrationDate`, `MembershipTier`, `CustomerSegment`, `CustomerStatus`) VALUES (23, 'Cynthy', 'Ghion', 'Male', '1969-07-08', 'Enugu', 'South East', '2025-12-29', 'Platinum', 'Frequent', 'Active');
+
+INSERT INTO `Customers` (`CustomerID`, `FirstName`, `LastName`, `Gender`, `DateOfBirth`, `City`, `Region`, `RegistrationDate`, `MembershipTier`, `CustomerSegment`, `CustomerStatus`) VALUES (24, 'Goldia', 'Maxsted', 'Male', '1991-09-20', 'Akure', 'South West', '2026-03-21', 'Gold', 'Occasional', 'Active');
+
+INSERT INTO `Customers` (`CustomerID`, `FirstName`, `LastName`, `Gender`, `DateOfBirth`, `City`, `Region`, `RegistrationDate`, `MembershipTier`, `CustomerSegment`, `CustomerStatus`) VALUES (25, 'Kristine', 'Powles', 'Male', '2004-01-21', 'Abeokuta', 'South West', '2024-02-27', 'Gold', 'Occasional', 'Active');
+
+INSERT INTO `Customers` (`CustomerID`, `FirstName`, `LastName`, `Gender`, `DateOfBirth`, `City`, `Region`, `RegistrationDate`, `MembershipTier`, `CustomerSegment`, `CustomerStatus`) VALUES (26, 'Jordan', 'Pirazzi', 'Male', '1980-05-10', 'Enugu', 'South East', '2024-11-17', 'Platinum', 'High value', 'Active');
+
+INSERT INTO `Customers` (`CustomerID`, `FirstName`, `LastName`, `Gender`, `DateOfBirth`, `City`, `Region`, `RegistrationDate`, `MembershipTier`, `CustomerSegment`, `CustomerStatus`) VALUES (27, 'Carilyn', 'Featonby', 'Male', '1979-12-26', 'Enugu', 'South East', '2024-08-30', 'Gold', 'One time', 'Inactive');
+
+INSERT INTO `Customers` (`CustomerID`, `FirstName`, `LastName`, `Gender`, `DateOfBirth`, `City`, `Region`, `RegistrationDate`, `MembershipTier`, `CustomerSegment`, `CustomerStatus`) VALUES (28, 'Jonathan', 'Graddon', 'Female', '1974-09-20', 'Abeokuta', 'South West', '2024-11-28', 'Gold', 'Occasional', 'Inactive');
+
+INSERT INTO `Customers` (`CustomerID`, `FirstName`, `LastName`, `Gender`, `DateOfBirth`, `City`, `Region`, `RegistrationDate`, `MembershipTier`, `CustomerSegment`, `CustomerStatus`) VALUES (29, 'Vinni', 'Aldous', 'Prefer not to say', '2002-09-19', 'Abuja', 'North Central', '2025-09-25', 'Silver', 'One time', 'At Risk');
+
+INSERT INTO `Customers` (`CustomerID`, `FirstName`, `LastName`, `Gender`, `DateOfBirth`, `City`, `Region`, `RegistrationDate`, `MembershipTier`, `CustomerSegment`, `CustomerStatus`) VALUES (30, 'Nealson', 'Dornan', 'Female', '1967-09-27', 'Benin City', 'South South', '2026-05-22', 'Silver', 'One time', 'Active');
+
+INSERT INTO `Customers` (`CustomerID`, `FirstName`, `LastName`, `Gender`, `DateOfBirth`, `City`, `Region`, `RegistrationDate`, `MembershipTier`, `CustomerSegment`, `CustomerStatus`) VALUES (31, 'Kenna', 'Bernon', 'Male', '1987-07-18', 'Benin City', 'South South', '2026-06-13', 'Silver', 'One time', 'Active');
+
+INSERT INTO `Customers` (`CustomerID`, `FirstName`, `LastName`, `Gender`, `DateOfBirth`, `City`, `Region`, `RegistrationDate`, `MembershipTier`, `CustomerSegment`, `CustomerStatus`) VALUES (32, 'Gene', 'Rubertis', 'Prefer not to say', NULL, 'Abuja', 'North Central', '2025-11-27', 'Gold', 'Occasional', 'At Risk');
+
+INSERT INTO `Customers` (`CustomerID`, `FirstName`, `LastName`, `Gender`, `DateOfBirth`, `City`, `Region`, `RegistrationDate`, `MembershipTier`, `CustomerSegment`, `CustomerStatus`) VALUES (33, 'Madella', 'Lamputt', 'Male', '1988-04-25', 'Port Harcourt', 'South South', '2025-12-08', 'Platinum', 'Frequent', 'Active');
+
+INSERT INTO `Customers` (`CustomerID`, `FirstName`, `LastName`, `Gender`, `DateOfBirth`, `City`, `Region`, `RegistrationDate`, `MembershipTier`, `CustomerSegment`, `CustomerStatus`) VALUES (34, 'Olivero', 'Wenderott', 'Male', '1980-05-28', 'Enugu', 'South East', '2024-10-07', 'Platinum', 'Frequent', 'At Risk');
+
+INSERT INTO `Customers` (`CustomerID`, `FirstName`, `LastName`, `Gender`, `DateOfBirth`, `City`, `Region`, `RegistrationDate`, `MembershipTier`, `CustomerSegment`, `CustomerStatus`) VALUES (35, 'Andrei', 'Camerana', 'Male', '2006-04-10', 'Abuja', 'North Central', '2024-12-17', 'Platinum', 'High value', 'Active');
+
+INSERT INTO `Customers` (`CustomerID`, `FirstName`, `LastName`, `Gender`, `DateOfBirth`, `City`, `Region`, `RegistrationDate`, `MembershipTier`, `CustomerSegment`, `CustomerStatus`) VALUES (36, 'Adler', 'Sherland', 'Male', '1999-10-17', 'Port Harcourt', 'South South', '2024-04-20', 'Gold', 'Occasional', 'Inactive');
+
+INSERT INTO `Customers` (`CustomerID`, `FirstName`, `LastName`, `Gender`, `DateOfBirth`, `City`, `Region`, `RegistrationDate`, `MembershipTier`, `CustomerSegment`, `CustomerStatus`) VALUES (37, 'Lucius', 'Orrom', 'Female', '1992-08-01', 'Abuja', 'North Central', '2024-10-10', 'Platinum', 'Frequent', 'At Risk');
+
+INSERT INTO `Customers` (`CustomerID`, `FirstName`, `LastName`, `Gender`, `DateOfBirth`, `City`, `Region`, `RegistrationDate`, `MembershipTier`, `CustomerSegment`, `CustomerStatus`) VALUES (38, 'Ilene', 'Farries', 'Female', '1971-01-18', 'Abeokuta', 'South West', '2024-10-30', 'Platinum', 'Frequent', 'At Risk');
+
+INSERT INTO `Customers` (`CustomerID`, `FirstName`, `LastName`, `Gender`, `DateOfBirth`, `City`, `Region`, `RegistrationDate`, `MembershipTier`, `CustomerSegment`, `CustomerStatus`) VALUES (39, 'Sib', 'Heinonen', 'Female', '1965-09-03', 'Lagos', 'South West', '2024-09-12', 'Platinum', 'High value', 'Active');
+
+INSERT INTO `Customers` (`CustomerID`, `FirstName`, `LastName`, `Gender`, `DateOfBirth`, `City`, `Region`, `RegistrationDate`, `MembershipTier`, `CustomerSegment`, `CustomerStatus`) VALUES (40, 'Caritta', 'Jouanot', 'Male', '1960-09-19', 'Abuja', 'North Central', '2024-10-22', 'Platinum', 'High value', 'Active');
+
+INSERT INTO `Customers` (`CustomerID`, `FirstName`, `LastName`, `Gender`, `DateOfBirth`, `City`, `Region`, `RegistrationDate`, `MembershipTier`, `CustomerSegment`, `CustomerStatus`) VALUES (41, 'Kilian', 'Flecknoe', 'Prefer not to say', '1996-03-16', 'Abeokuta', 'South West', '2024-09-02', 'Gold', 'Frequent', 'Active');
+
+INSERT INTO `Customers` (`CustomerID`, `FirstName`, `LastName`, `Gender`, `DateOfBirth`, `City`, `Region`, `RegistrationDate`, `MembershipTier`, `CustomerSegment`, `CustomerStatus`) VALUES (42, 'Pip', 'Benzing', 'Prefer not to say', '1974-04-26', 'Lagos', 'South West', '2024-07-24', 'Platinum', 'Frequent', 'At Risk');
+
+INSERT INTO `Customers` (`CustomerID`, `FirstName`, `LastName`, `Gender`, `DateOfBirth`, `City`, `Region`, `RegistrationDate`, `MembershipTier`, `CustomerSegment`, `CustomerStatus`) VALUES (43, 'Mildrid', 'Dayne', 'Prefer not to say', '1984-03-30', 'Benin City', 'South South', '2024-07-14', 'None', 'No purchase', 'Inactive');
+
+INSERT INTO `Customers` (`CustomerID`, `FirstName`, `LastName`, `Gender`, `DateOfBirth`, `City`, `Region`, `RegistrationDate`, `MembershipTier`, `CustomerSegment`, `CustomerStatus`) VALUES (44, 'Shayla', 'Merle', 'Male', '1969-12-29', 'Akure', 'South West', '2024-10-22', 'Platinum', 'High value', 'Active');
+
+INSERT INTO `Customers` (`CustomerID`, `FirstName`, `LastName`, `Gender`, `DateOfBirth`, `City`, `Region`, `RegistrationDate`, `MembershipTier`, `CustomerSegment`, `CustomerStatus`) VALUES (45, 'Alasdair', 'Bignold', 'Prefer not to say', '1967-09-24', 'Abuja', 'North Central', '2024-03-23', 'Silver', 'One time', 'At Risk');
+
+INSERT INTO `Customers` (`CustomerID`, `FirstName`, `LastName`, `Gender`, `DateOfBirth`, `City`, `Region`, `RegistrationDate`, `MembershipTier`, `CustomerSegment`, `CustomerStatus`) VALUES (46, 'Corrine', 'Bolsteridge', 'Prefer not to say', '1970-11-21', 'Benin City', 'South South', '2025-09-21', 'None', 'No purchase', 'Inactive');
+
+INSERT INTO `Customers` (`CustomerID`, `FirstName`, `LastName`, `Gender`, `DateOfBirth`, `City`, `Region`, `RegistrationDate`, `MembershipTier`, `CustomerSegment`, `CustomerStatus`) VALUES (47, 'Caria', 'Arnoult', 'Prefer not to say', '1994-08-31', 'Ibadan', 'South West', '2025-01-29', 'Gold', 'Occasional', 'Active');
+
+INSERT INTO `Customers` (`CustomerID`, `FirstName`, `LastName`, `Gender`, `DateOfBirth`, `City`, `Region`, `RegistrationDate`, `MembershipTier`, `CustomerSegment`, `CustomerStatus`) VALUES (48, 'Dell', 'Downer', 'Female', '1974-05-06', 'Kano', 'North West', '2024-06-16', 'Silver', 'One time', 'Active');
+
+INSERT INTO `Customers` (`CustomerID`, `FirstName`, `LastName`, `Gender`, `DateOfBirth`, `City`, `Region`, `RegistrationDate`, `MembershipTier`, `CustomerSegment`, `CustomerStatus`) VALUES (49, 'Talbert', 'Bramhill', 'Female', '2003-09-26', 'Benin City', 'South South', '2025-11-09', 'Platinum', 'Frequent', 'At Risk');
+
+INSERT INTO `Customers` (`CustomerID`, `FirstName`, `LastName`, `Gender`, `DateOfBirth`, `City`, `Region`, `RegistrationDate`, `MembershipTier`, `CustomerSegment`, `CustomerStatus`) VALUES (50, 'Lucina', 'Dreinan', 'Prefer not to say', '1965-11-23', 'Abuja', 'North Central', '2025-04-03', 'Platinum', 'High value', 'Active');
+
+CREATE TABLE `ProductCategories` (
+  `CategoryID` INT PRIMARY KEY,
+  `CategoryName` VARCHAR(60),
+  `CategoryDescription` VARCHAR(255)
+) ENGINE=InnoDB;
+
+INSERT INTO `ProductCategories` (`CategoryID`, `CategoryName`, `CategoryDescription`) VALUES (1, 'Groceries', 'Packaged food, beverages and everyday food essentials');
+
+INSERT INTO `ProductCategories` (`CategoryID`, `CategoryName`, `CategoryDescription`) VALUES (2, 'Beauty & Personal Care', 'Skincare, haircare and personal grooming products');
+
+INSERT INTO `ProductCategories` (`CategoryID`, `CategoryName`, `CategoryDescription`) VALUES (3, 'Clothing', 'Apparel and wearable clothing items');
+
+INSERT INTO `ProductCategories` (`CategoryID`, `CategoryName`, `CategoryDescription`) VALUES (4, 'Electronics', 'Consumer electronics and digital accessories');
+
+INSERT INTO `ProductCategories` (`CategoryID`, `CategoryName`, `CategoryDescription`) VALUES (5, 'Home & Kitchen', 'Kitchenware, furnishings and home-use products');
+
+INSERT INTO `ProductCategories` (`CategoryID`, `CategoryName`, `CategoryDescription`) VALUES (6, 'Health & Wellness', 'Health, fitness and personal wellness products');
+
+INSERT INTO `ProductCategories` (`CategoryID`, `CategoryName`, `CategoryDescription`) VALUES (7, 'Household Products', 'Cleaning, storage and general household essentials');
+
+CREATE TABLE `Products` (
+  `ProductID` INT PRIMARY KEY,
+  `ProductName` VARCHAR(100),
+  `CategoryID` INT,
+  `UnitPrice` DECIMAL(12,2),
+  `ProductCost` DECIMAL(12,2),
+  `ProductStatus` VARCHAR(20),
+  FOREIGN KEY (CategoryID) REFERENCES ProductCategories(CategoryID)
+) ENGINE=InnoDB;
+
+INSERT INTO `Products` (`ProductID`, `ProductName`, `CategoryID`, `UnitPrice`, `ProductCost`, `ProductStatus`) VALUES (1, 'Gluten-Free Pancake Mix', 1, 84100.0, 60300.0, 'Active');
+
+INSERT INTO `Products` (`ProductID`, `ProductName`, `CategoryID`, `UnitPrice`, `ProductCost`, `ProductStatus`) VALUES (2, 'Chocolate Mint Cookies', 1, 71800.0, 46500.0, 'Active');
+
+INSERT INTO `Products` (`ProductID`, `ProductName`, `CategoryID`, `UnitPrice`, `ProductCost`, `ProductStatus`) VALUES (3, 'Miso Soup Starter', 1, 53100.0, 32300.0, 'Active');
+
+INSERT INTO `Products` (`ProductID`, `ProductName`, `CategoryID`, `UnitPrice`, `ProductCost`, `ProductStatus`) VALUES (4, 'Mini Indoor Hydroponic Garden', 5, 73400.0, 51200.0, 'Discontinued');
+
+INSERT INTO `Products` (`ProductID`, `ProductName`, `CategoryID`, `UnitPrice`, `ProductCost`, `ProductStatus`) VALUES (5, 'Grilled Veggie Burgers', 1, 58800.0, 40500.0, 'Active');
+
+INSERT INTO `Products` (`ProductID`, `ProductName`, `CategoryID`, `UnitPrice`, `ProductCost`, `ProductStatus`) VALUES (6, 'Sliced Strawberries', 1, 88500.0, 46900.0, 'Active');
+
+INSERT INTO `Products` (`ProductID`, `ProductName`, `CategoryID`, `UnitPrice`, `ProductCost`, `ProductStatus`) VALUES (7, 'Organic Lentil Soup', 1, 78800.0, 56700.0, 'Discontinued');
+
+INSERT INTO `Products` (`ProductID`, `ProductName`, `CategoryID`, `UnitPrice`, `ProductCost`, `ProductStatus`) VALUES (8, 'Maple Bacon Popcorn', 1, 62100.0, 38700.0, 'Active');
+
+INSERT INTO `Products` (`ProductID`, `ProductName`, `CategoryID`, `UnitPrice`, `ProductCost`, `ProductStatus`) VALUES (9, 'Stuffed Bell Peppers', 1, 79200.0, 47600.0, 'Active');
+
+INSERT INTO `Products` (`ProductID`, `ProductName`, `CategoryID`, `UnitPrice`, `ProductCost`, `ProductStatus`) VALUES (10, 'Portable Solar Charger', 4, 74000.0, 47900.0, 'Out of Stock');
+
+INSERT INTO `Products` (`ProductID`, `ProductName`, `CategoryID`, `UnitPrice`, `ProductCost`, `ProductStatus`) VALUES (11, 'Garden Tool Belt', 7, 73900.0, 57400.0, 'Active');
+
+INSERT INTO `Products` (`ProductID`, `ProductName`, `CategoryID`, `UnitPrice`, `ProductCost`, `ProductStatus`) VALUES (12, 'Outdoor Camping Lantern', 4, 75800.0, 49100.0, 'Active');
+
+INSERT INTO `Products` (`ProductID`, `ProductName`, `CategoryID`, `UnitPrice`, `ProductCost`, `ProductStatus`) VALUES (13, 'Memory Foam Mattress Topper', 6, 63300.0, 34300.0, 'Discontinued');
+
+INSERT INTO `Products` (`ProductID`, `ProductName`, `CategoryID`, `UnitPrice`, `ProductCost`, `ProductStatus`) VALUES (14, 'Daily Moisturising Body Lotion', 2, 92400.0, 57600.0, 'Active');
+
+INSERT INTO `Products` (`ProductID`, `ProductName`, `CategoryID`, `UnitPrice`, `ProductCost`, `ProductStatus`) VALUES (15, 'Herb Seasoned Couscous', 1, 77000.0, 51000.0, 'Out of Stock');
+
+INSERT INTO `Products` (`ProductID`, `ProductName`, `CategoryID`, `UnitPrice`, `ProductCost`, `ProductStatus`) VALUES (16, 'Aged White Cheddar Popcorn', 1, 83100.0, 58700.0, 'Out of Stock');
+
+INSERT INTO `Products` (`ProductID`, `ProductName`, `CategoryID`, `UnitPrice`, `ProductCost`, `ProductStatus`) VALUES (17, 'Teriyaki Tofu Stir-Fry', 1, 92000.0, 66800.0, 'Out of Stock');
+
+INSERT INTO `Products` (`ProductID`, `ProductName`, `CategoryID`, `UnitPrice`, `ProductCost`, `ProductStatus`) VALUES (18, 'Kids'' Gardening Tools Set', 7, 92000.0, 62600.0, 'Discontinued');
+
+INSERT INTO `Products` (`ProductID`, `ProductName`, `CategoryID`, `UnitPrice`, `ProductCost`, `ProductStatus`) VALUES (19, 'Hibiscus Tea Bags', 1, 77300.0, 54000.0, 'Active');
+
+INSERT INTO `Products` (`ProductID`, `ProductName`, `CategoryID`, `UnitPrice`, `ProductCost`, `ProductStatus`) VALUES (20, 'Classic Cheesecake Mix', 1, 93900.0, 55700.0, 'Active');
+
+INSERT INTO `Products` (`ProductID`, `ProductName`, `CategoryID`, `UnitPrice`, `ProductCost`, `ProductStatus`) VALUES (21, 'Luxury Bath Robe', 3, 77500.0, 57700.0, 'Active');
+
+INSERT INTO `Products` (`ProductID`, `ProductName`, `CategoryID`, `UnitPrice`, `ProductCost`, `ProductStatus`) VALUES (22, 'Cocktail Shaker Set', 5, 80400.0, 43400.0, 'Active');
+
+INSERT INTO `Products` (`ProductID`, `ProductName`, `CategoryID`, `UnitPrice`, `ProductCost`, `ProductStatus`) VALUES (23, 'Ground Cinnamon', 1, 81800.0, 56500.0, 'Out of Stock');
+
+INSERT INTO `Products` (`ProductID`, `ProductName`, `CategoryID`, `UnitPrice`, `ProductCost`, `ProductStatus`) VALUES (24, 'Mini Projector', 4, 81000.0, 62100.0, 'Active');
+
+INSERT INTO `Products` (`ProductID`, `ProductName`, `CategoryID`, `UnitPrice`, `ProductCost`, `ProductStatus`) VALUES (25, 'Spicy Thai Coconut Soup', 1, 78400.0, 59300.0, 'Discontinued');
+
+INSERT INTO `Products` (`ProductID`, `ProductName`, `CategoryID`, `UnitPrice`, `ProductCost`, `ProductStatus`) VALUES (26, 'Knitted Infinity Scarf', 3, 76700.0, 51900.0, 'Active');
+
+INSERT INTO `Products` (`ProductID`, `ProductName`, `CategoryID`, `UnitPrice`, `ProductCost`, `ProductStatus`) VALUES (27, 'Fitness Resistance Bands', 6, 80600.0, 47700.0, 'Active');
+
+INSERT INTO `Products` (`ProductID`, `ProductName`, `CategoryID`, `UnitPrice`, `ProductCost`, `ProductStatus`) VALUES (28, 'Travel Document Organizer', 7, 70800.0, 51100.0, 'Active');
+
+INSERT INTO `Products` (`ProductID`, `ProductName`, `CategoryID`, `UnitPrice`, `ProductCost`, `ProductStatus`) VALUES (29, 'Banana Peanut Butter Smoothie', 1, 98200.0, 66800.0, 'Active');
+
+INSERT INTO `Products` (`ProductID`, `ProductName`, `CategoryID`, `UnitPrice`, `ProductCost`, `ProductStatus`) VALUES (30, 'Handmade Leather Journal', 5, 96600.0, 70700.0, 'Active');
+
+INSERT INTO `Products` (`ProductID`, `ProductName`, `CategoryID`, `UnitPrice`, `ProductCost`, `ProductStatus`) VALUES (31, 'Customizable Name Plate', 7, 92200.0, 66400.0, 'Active');
+
+INSERT INTO `Products` (`ProductID`, `ProductName`, `CategoryID`, `UnitPrice`, `ProductCost`, `ProductStatus`) VALUES (32, 'Whole Grain Mustard', 1, 55200.0, 29100.0, 'Out of Stock');
+
+INSERT INTO `Products` (`ProductID`, `ProductName`, `CategoryID`, `UnitPrice`, `ProductCost`, `ProductStatus`) VALUES (33, 'Decorative LED Neon Sign', 4, 56800.0, 34000.0, 'Discontinued');
+
+INSERT INTO `Products` (`ProductID`, `ProductName`, `CategoryID`, `UnitPrice`, `ProductCost`, `ProductStatus`) VALUES (34, 'Sustainable Wooden Toys', 7, 78400.0, 44600.0, 'Active');
+
+INSERT INTO `Products` (`ProductID`, `ProductName`, `CategoryID`, `UnitPrice`, `ProductCost`, `ProductStatus`) VALUES (35, 'Silicone Stretch Lids', 5, 72800.0, 52800.0, 'Active');
+
+INSERT INTO `Products` (`ProductID`, `ProductName`, `CategoryID`, `UnitPrice`, `ProductCost`, `ProductStatus`) VALUES (36, 'Magnetic Screen Door', 7, 93400.0, 55500.0, 'Active');
+
+INSERT INTO `Products` (`ProductID`, `ProductName`, `CategoryID`, `UnitPrice`, `ProductCost`, `ProductStatus`) VALUES (37, 'Chocolate Avocado Pudding', 1, 78200.0, 54300.0, 'Discontinued');
+
+INSERT INTO `Products` (`ProductID`, `ProductName`, `CategoryID`, `UnitPrice`, `ProductCost`, `ProductStatus`) VALUES (38, 'Grilled Veggie Burgers', 1, 61000.0, 41100.0, 'Active');
+
+INSERT INTO `Products` (`ProductID`, `ProductName`, `CategoryID`, `UnitPrice`, `ProductCost`, `ProductStatus`) VALUES (39, 'Green Smoothie Mix', 1, 92700.0, 64900.0, 'Active');
+
+INSERT INTO `Products` (`ProductID`, `ProductName`, `CategoryID`, `UnitPrice`, `ProductCost`, `ProductStatus`) VALUES (40, 'Roasted Garlic Mashed Potatoes', 1, 94200.0, 61200.0, 'Active');
+
+CREATE TABLE `Stores` (
+  `StoreID` INT PRIMARY KEY,
+  `StoreName` VARCHAR(100),
+  `StoreType` VARCHAR(30),
+  `City` VARCHAR(60),
+  `Region` VARCHAR(40),
+  `Address` VARCHAR(120),
+  `OpeningDate` DATE
+) ENGINE=InnoDB;
+
+INSERT INTO `Stores` (`StoreID`, `StoreName`, `StoreType`, `City`, `Region`, `Address`, `OpeningDate`) VALUES (1, 'ShopSphere Lagos Island', 'Flagship Store', 'Lagos', 'South West', '12 Marina Road', '2021-03-15');
+
+INSERT INTO `Stores` (`StoreID`, `StoreName`, `StoreType`, `City`, `Region`, `Address`, `OpeningDate`) VALUES (2, 'ShopSphere Ikeja', 'Physical Store', 'Lagos', 'South West', '24 Allen Avenue', '2022-06-01');
+
+INSERT INTO `Stores` (`StoreID`, `StoreName`, `StoreType`, `City`, `Region`, `Address`, `OpeningDate`) VALUES (3, 'ShopSphere Ibadan', 'Physical Store', 'Ibadan', 'South West', '8 Ring Road', '2022-11-10');
+
+INSERT INTO `Stores` (`StoreID`, `StoreName`, `StoreType`, `City`, `Region`, `Address`, `OpeningDate`) VALUES (4, 'ShopSphere Abeokuta', 'Outlet', 'Abeokuta', 'South West', '16 Kuto Road', '2023-02-20');
+
+INSERT INTO `Stores` (`StoreID`, `StoreName`, `StoreType`, `City`, `Region`, `Address`, `OpeningDate`) VALUES (5, 'ShopSphere Abuja', 'Flagship Store', 'Abuja', 'North Central', '31 Garki District', '2021-09-01');
+
+INSERT INTO `Stores` (`StoreID`, `StoreName`, `StoreType`, `City`, `Region`, `Address`, `OpeningDate`) VALUES (6, 'ShopSphere Benin', 'Physical Store', 'Benin City', 'South South', '7 Airport Road', '2023-05-12');
+
+INSERT INTO `Stores` (`StoreID`, `StoreName`, `StoreType`, `City`, `Region`, `Address`, `OpeningDate`) VALUES (7, 'ShopSphere Port Harcourt', 'Physical Store', 'Port Harcourt', 'South South', '19 Aba Road', '2022-08-05');
+
+INSERT INTO `Stores` (`StoreID`, `StoreName`, `StoreType`, `City`, `Region`, `Address`, `OpeningDate`) VALUES (8, 'ShopSphere Enugu', 'Outlet', 'Enugu', 'South East', '5 Ogui Road', '2024-01-18');
+
+CREATE TABLE `SalesTransactions` (
+  `TransactionID` INT PRIMARY KEY,
+  `CustomerID` INT,
+  `StoreID` INT NULL,
+  `TransactionDate` DATE,
+  `SalesChannel` VARCHAR(20),
+  `TransactionStatus` VARCHAR(20),
+  `PaymentMethod` VARCHAR(30),
+  FOREIGN KEY (CustomerID) REFERENCES Customers(CustomerID),
+  FOREIGN KEY (StoreID) REFERENCES Stores(StoreID)
+) ENGINE=InnoDB;
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (1, 44, NULL, '2025-03-23', 'Online', 'Refunded', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (2, 42, 1.0, '2025-04-23', 'In-Store', 'Completed', 'Bank Transfer');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (3, 50, NULL, '2025-08-04', 'Mobile App', 'Completed', 'Cash');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (4, 3, NULL, '2026-06-04', 'Online', 'Completed', 'Bank Transfer');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (5, 22, NULL, '2025-05-08', 'Online', 'Completed', 'USSD');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (6, 9, 7.0, '2026-02-06', 'In-Store', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (7, 50, 7.0, '2026-03-08', 'In-Store', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (8, 17, NULL, '2025-01-17', 'Mobile App', 'Completed', 'Bank Transfer');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (9, 3, 1.0, '2026-04-14', 'In-Store', 'Completed', 'Bank Transfer');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (10, 7, NULL, '2026-02-26', 'Mobile App', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (11, 24, 8.0, '2026-04-26', 'In-Store', 'Completed', 'Cash');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (12, 3, NULL, '2026-02-08', 'Online', 'Completed', 'Bank Transfer');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (13, 44, 7.0, '2025-10-27', 'In-Store', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (14, 39, NULL, '2025-04-20', 'Online', 'Completed', 'Cash');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (15, 26, 1.0, '2026-05-04', 'In-Store', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (16, 3, 3.0, '2026-05-20', 'In-Store', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (17, 19, NULL, '2025-02-12', 'Online', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (18, 9, 7.0, '2026-04-15', 'In-Store', 'Completed', 'Cash');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (19, 3, NULL, '2026-05-16', 'Online', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (20, 40, NULL, '2025-05-28', 'Online', 'Completed', 'Cash');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (21, 33, 6.0, '2026-02-18', 'In-Store', 'Completed', 'Bank Transfer');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (22, 37, 8.0, '2025-01-17', 'In-Store', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (23, 16, NULL, '2026-02-18', 'Online', 'Refunded', 'Bank Transfer');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (24, 32, 4.0, '2026-03-06', 'In-Store', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (25, 41, NULL, '2026-05-06', 'Online', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (26, 3, 4.0, '2026-06-09', 'In-Store', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (27, 40, 8.0, '2026-05-29', 'In-Store', 'Completed', 'USSD');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (28, 13, 3.0, '2025-12-24', 'In-Store', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (29, 19, NULL, '2025-04-06', 'Online', 'Cancelled', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (30, 49, NULL, '2025-12-07', 'Online', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (31, 39, NULL, '2026-04-10', 'Mobile App', 'Completed', 'USSD');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (32, 50, NULL, '2025-08-25', 'Mobile App', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (33, 9, NULL, '2026-05-10', 'Online', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (34, 3, NULL, '2026-06-03', 'Online', 'Cancelled', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (35, 9, NULL, '2026-06-06', 'Mobile App', 'Completed', 'Bank Transfer');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (36, 19, NULL, '2026-01-27', 'Mobile App', 'Completed', 'Bank Transfer');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (37, 20, NULL, '2026-05-16', 'Online', 'Cancelled', 'Bank Transfer');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (38, 2, NULL, '2026-01-13', 'Online', 'Completed', 'Bank Transfer');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (39, 44, 2.0, '2025-11-18', 'In-Store', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (40, 50, NULL, '2025-05-15', 'Online', 'Completed', 'Cash');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (41, 10, NULL, '2026-04-11', 'Mobile App', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (42, 40, NULL, '2025-11-07', 'Online', 'Refunded', 'Bank Transfer');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (43, 44, 7.0, '2026-06-29', 'In-Store', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (44, 12, 2.0, '2026-05-14', 'In-Store', 'Completed', 'USSD');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (45, 33, NULL, '2026-06-16', 'Mobile App', 'Cancelled', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (46, 3, 1.0, '2026-06-21', 'In-Store', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (47, 11, NULL, '2025-02-17', 'Online', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (48, 13, NULL, '2026-02-25', 'Online', 'Completed', 'Bank Transfer');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (49, 41, NULL, '2026-01-21', 'Online', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (50, 18, NULL, '2026-01-07', 'Mobile App', 'Completed', 'Cash');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (51, 3, NULL, '2026-06-22', 'Online', 'Completed', 'Cash');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (52, 44, 2.0, '2026-02-21', 'In-Store', 'Completed', 'Bank Transfer');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (53, 40, 8.0, '2026-05-12', 'In-Store', 'Completed', 'Bank Transfer');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (54, 10, NULL, '2026-05-06', 'Online', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (55, 47, 4.0, '2026-01-10', 'In-Store', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (56, 9, NULL, '2025-12-07', 'Online', 'Refunded', 'Bank Transfer');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (57, 47, 6.0, '2026-06-15', 'In-Store', 'Cancelled', 'Cash');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (58, 9, NULL, '2026-02-16', 'Mobile App', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (59, 40, NULL, '2025-11-27', 'Mobile App', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (60, 9, NULL, '2025-12-25', 'Online', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (61, 33, NULL, '2025-12-18', 'Mobile App', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (62, 50, NULL, '2026-03-28', 'Online', 'Completed', 'Bank Transfer');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (63, 41, 5.0, '2026-06-12', 'In-Store', 'Cancelled', 'Bank Transfer');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (64, 3, 2.0, '2026-02-26', 'In-Store', 'Completed', 'Bank Transfer');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (65, 1, NULL, '2025-11-09', 'Online', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (66, 6, NULL, '2025-08-28', 'Online', 'Cancelled', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (67, 41, NULL, '2025-04-28', 'Mobile App', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (68, 34, NULL, '2026-05-15', 'Mobile App', 'Refunded', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (69, 50, 6.0, '2026-04-28', 'In-Store', 'Completed', 'Cash');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (70, 26, 2.0, '2026-02-16', 'In-Store', 'Completed', 'Cash');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (71, 14, NULL, '2026-06-09', 'Online', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (72, 40, NULL, '2025-06-08', 'Mobile App', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (73, 49, NULL, '2026-03-12', 'Mobile App', 'Completed', 'Bank Transfer');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (74, 40, NULL, '2026-05-29', 'Mobile App', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (75, 16, 2.0, '2025-05-15', 'In-Store', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (76, 12, 8.0, '2026-02-18', 'In-Store', 'Cancelled', 'Bank Transfer');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (77, 44, 5.0, '2025-10-06', 'In-Store', 'Completed', 'Cash');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (78, 3, 8.0, '2026-04-15', 'In-Store', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (79, 40, NULL, '2026-01-25', 'Mobile App', 'Refunded', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (80, 40, 4.0, '2025-03-20', 'In-Store', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (81, 14, NULL, '2026-01-17', 'Online', 'Completed', 'USSD');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (82, 28, NULL, '2025-01-24', 'Mobile App', 'Completed', 'USSD');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (83, 12, NULL, '2026-04-12', 'Online', 'Completed', 'Cash');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (84, 14, NULL, '2026-02-01', 'Online', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (85, 28, NULL, '2025-07-25', 'Mobile App', 'Completed', 'USSD');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (86, 37, 1.0, '2025-11-26', 'In-Store', 'Completed', 'USSD');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (87, 16, 6.0, '2026-03-17', 'In-Store', 'Refunded', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (88, 34, NULL, '2025-02-05', 'Online', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (89, 18, 3.0, '2025-01-14', 'In-Store', 'Completed', 'Cash');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (90, 44, 1.0, '2026-03-30', 'In-Store', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (91, 10, 1.0, '2026-03-10', 'In-Store', 'Refunded', 'Bank Transfer');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (92, 9, NULL, '2025-02-13', 'Mobile App', 'Completed', 'USSD');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (93, 19, NULL, '2025-10-17', 'Mobile App', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (94, 5, NULL, '2025-10-14', 'Online', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (95, 50, 8.0, '2026-02-17', 'In-Store', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (96, 26, NULL, '2025-11-05', 'Online', 'Completed', 'Bank Transfer');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (97, 44, 7.0, '2025-03-04', 'In-Store', 'Cancelled', 'Bank Transfer');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (98, 23, 1.0, '2026-04-09', 'In-Store', 'Refunded', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (99, 36, NULL, '2025-04-27', 'Online', 'Completed', 'Bank Transfer');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (100, 33, 1.0, '2026-02-28', 'In-Store', 'Completed', 'Bank Transfer');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (101, 39, NULL, '2025-07-29', 'Online', 'Completed', 'USSD');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (102, 11, NULL, '2026-04-06', 'Online', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (103, 42, NULL, '2025-12-17', 'Online', 'Completed', 'Bank Transfer');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (104, 42, 6.0, '2025-11-28', 'In-Store', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (105, 3, 1.0, '2026-04-30', 'In-Store', 'Refunded', 'Bank Transfer');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (106, 34, 7.0, '2025-02-15', 'In-Store', 'Completed', 'Cash');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (107, 36, 6.0, '2025-01-07', 'In-Store', 'Completed', 'Cash');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (108, 35, NULL, '2025-11-09', 'Online', 'Completed', 'Cash');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (109, 40, NULL, '2025-06-29', 'Online', 'Completed', 'USSD');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (110, 40, NULL, '2025-08-04', 'Online', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (111, 19, NULL, '2025-06-25', 'Online', 'Completed', 'Bank Transfer');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (112, 36, 1.0, '2025-01-25', 'In-Store', 'Completed', 'Cash');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (113, 35, NULL, '2026-03-15', 'Online', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (114, 4, 8.0, '2026-06-23', 'In-Store', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (115, 3, 4.0, '2026-05-07', 'In-Store', 'Cancelled', 'Bank Transfer');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (116, 20, NULL, '2026-03-04', 'Online', 'Completed', 'USSD');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (117, 9, NULL, '2025-09-13', 'Mobile App', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (118, 33, NULL, '2026-06-28', 'Online', 'Completed', 'Bank Transfer');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (119, 44, NULL, '2025-07-16', 'Online', 'Completed', 'Bank Transfer');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (120, 34, 4.0, '2025-03-07', 'In-Store', 'Completed', 'Bank Transfer');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (121, 14, NULL, '2026-05-01', 'Mobile App', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (122, 44, NULL, '2025-06-19', 'Online', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (123, 9, NULL, '2025-11-14', 'Online', 'Completed', 'Cash');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (124, 41, NULL, '2025-11-30', 'Online', 'Completed', 'USSD');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (125, 40, NULL, '2026-05-06', 'Online', 'Completed', 'Bank Transfer');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (126, 38, 3.0, '2026-03-01', 'In-Store', 'Completed', 'Cash');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (127, 36, 7.0, '2026-02-08', 'In-Store', 'Refunded', 'Cash');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (128, 10, NULL, '2026-05-12', 'Mobile App', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (129, 2, NULL, '2025-05-08', 'Online', 'Completed', 'Bank Transfer');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (130, 24, NULL, '2026-04-15', 'Mobile App', 'Cancelled', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (131, 13, NULL, '2025-11-04', 'Online', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (132, 44, NULL, '2025-03-07', 'Online', 'Completed', 'Cash');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (133, 18, 4.0, '2026-06-02', 'In-Store', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (134, 25, NULL, '2026-01-23', 'Mobile App', 'Completed', 'Cash');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (135, 15, 1.0, '2026-01-13', 'In-Store', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (136, 37, NULL, '2026-02-27', 'Mobile App', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (137, 50, NULL, '2026-01-06', 'Online', 'Completed', 'Bank Transfer');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (138, 3, 1.0, '2026-04-03', 'In-Store', 'Completed', 'Bank Transfer');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (139, 9, NULL, '2025-05-22', 'Online', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (140, 7, NULL, '2025-08-09', 'Online', 'Completed', 'Bank Transfer');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (141, 6, NULL, '2025-06-08', 'Mobile App', 'Completed', 'Bank Transfer');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (142, 50, 4.0, '2025-05-04', 'In-Store', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (143, 19, NULL, '2026-02-27', 'Online', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (144, 35, NULL, '2025-01-15', 'Online', 'Completed', 'Cash');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (145, 35, NULL, '2025-07-22', 'Online', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (146, 34, 4.0, '2025-09-14', 'In-Store', 'Completed', 'Bank Transfer');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (147, 46, NULL, '2025-12-18', 'Online', 'Refunded', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (148, 17, NULL, '2025-02-15', 'Online', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (149, 23, NULL, '2026-06-29', 'Mobile App', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (150, 10, 4.0, '2026-05-03', 'In-Store', 'Completed', 'Cash');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (151, 3, 7.0, '2026-06-09', 'In-Store', 'Completed', 'Bank Transfer');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (152, 44, NULL, '2025-06-12', 'Online', 'Cancelled', 'Cash');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (153, 47, NULL, '2026-06-06', 'Online', 'Completed', 'Cash');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (154, 50, 5.0, '2025-05-10', 'In-Store', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (155, 30, 8.0, '2026-05-24', 'In-Store', 'Refunded', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (156, 23, NULL, '2026-03-21', 'Mobile App', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (157, 42, 5.0, '2026-03-20', 'In-Store', 'Completed', 'Bank Transfer');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (158, 50, NULL, '2025-09-10', 'Online', 'Cancelled', 'Cash');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (159, 4, NULL, '2026-06-05', 'Online', 'Cancelled', 'Cash');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (160, 23, 6.0, '2026-02-26', 'In-Store', 'Refunded', 'Cash');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (161, 47, NULL, '2025-02-06', 'Online', 'Completed', 'Cash');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (162, 50, NULL, '2025-10-29', 'Online', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (163, 6, NULL, '2025-02-09', 'Online', 'Completed', 'Bank Transfer');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (164, 10, NULL, '2026-04-22', 'Mobile App', 'Completed', 'Cash');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (165, 38, 3.0, '2025-07-19', 'In-Store', 'Completed', 'Bank Transfer');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (166, 1, 2.0, '2026-02-01', 'In-Store', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (167, 26, 2.0, '2026-06-20', 'In-Store', 'Completed', 'Bank Transfer');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (168, 33, NULL, '2026-02-20', 'Online', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (169, 9, NULL, '2025-05-03', 'Mobile App', 'Completed', 'Bank Transfer');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (170, 9, NULL, '2025-04-27', 'Online', 'Refunded', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (171, 7, 6.0, '2026-06-16', 'In-Store', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (172, 22, 7.0, '2026-02-08', 'In-Store', 'Cancelled', 'USSD');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (173, 44, NULL, '2025-02-25', 'Online', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (174, 50, NULL, '2025-10-05', 'Online', 'Completed', 'Cash');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (175, 34, 7.0, '2026-01-27', 'In-Store', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (176, 31, 7.0, '2026-06-24', 'In-Store', 'Completed', 'Cash');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (177, 26, NULL, '2026-04-11', 'Online', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (178, 44, NULL, '2025-06-23', 'Mobile App', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (179, 41, 7.0, '2025-09-01', 'In-Store', 'Cancelled', 'USSD');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (180, 32, 5.0, '2026-02-13', 'In-Store', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (181, 44, NULL, '2026-01-25', 'Mobile App', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (182, 38, NULL, '2025-08-12', 'Online', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (183, 30, 7.0, '2026-06-07', 'In-Store', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (184, 29, NULL, '2026-01-09', 'Online', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (185, 9, 5.0, '2026-05-29', 'In-Store', 'Cancelled', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (186, 33, NULL, '2026-06-28', 'Mobile App', 'Refunded', 'Bank Transfer');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (187, 43, 4.0, '2025-07-05', 'In-Store', 'Refunded', 'USSD');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (188, 41, NULL, '2025-09-11', 'Mobile App', 'Cancelled', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (189, 24, 1.0, '2026-06-25', 'In-Store', 'Completed', 'Bank Transfer');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (190, 50, 5.0, '2025-09-30', 'In-Store', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (191, 7, 4.0, '2026-02-20', 'In-Store', 'Cancelled', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (192, 40, 3.0, '2025-10-31', 'In-Store', 'Completed', 'Bank Transfer');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (193, 13, NULL, '2025-06-19', 'Mobile App', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (194, 21, 1.0, '2025-07-06', 'In-Store', 'Refunded', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (195, 15, NULL, '2025-01-01', 'Online', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (196, 48, NULL, '2025-03-07', 'Online', 'Refunded', 'Cash');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (197, 24, 7.0, '2026-06-10', 'In-Store', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (198, 45, NULL, '2026-01-12', 'Online', 'Completed', 'Bank Transfer');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (199, 23, NULL, '2026-03-11', 'Mobile App', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (200, 44, 1.0, '2026-03-10', 'In-Store', 'Completed', 'Bank Transfer');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (201, 5, 2.0, '2025-12-18', 'In-Store', 'Refunded', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (202, 37, 3.0, '2025-12-30', 'In-Store', 'Completed', 'Bank Transfer');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (203, 3, NULL, '2026-03-25', 'Online', 'Completed', 'Bank Transfer');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (204, 25, NULL, '2026-06-30', 'Online', 'Completed', 'Cash');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (205, 3, NULL, '2026-06-04', 'Mobile App', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (206, 8, NULL, '2025-08-13', 'Mobile App', 'Completed', 'Bank Transfer');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (207, 10, NULL, '2026-04-21', 'Online', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (208, 9, 5.0, '2025-08-09', 'In-Store', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (209, 19, 2.0, '2025-07-05', 'In-Store', 'Completed', 'Cash');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (210, 3, 2.0, '2026-04-20', 'In-Store', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (211, 35, 2.0, '2026-04-19', 'In-Store', 'Completed', 'Bank Transfer');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (212, 48, NULL, '2026-06-12', 'Mobile App', 'Completed', 'Cash');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (213, 1, NULL, '2025-08-27', 'Online', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (214, 12, 3.0, '2026-04-01', 'In-Store', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (215, 1, 2.0, '2025-05-12', 'In-Store', 'Completed', 'Cash');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (216, 49, NULL, '2026-03-07', 'Online', 'Completed', 'Bank Transfer');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (217, 26, NULL, '2025-06-19', 'Mobile App', 'Cancelled', 'Cash');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (218, 50, 8.0, '2025-09-04', 'In-Store', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (219, 26, NULL, '2026-06-03', 'Online', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (220, 5, NULL, '2026-02-13', 'Online', 'Cancelled', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (221, 9, NULL, '2025-11-25', 'Mobile App', 'Completed', 'Bank Transfer');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (222, 5, NULL, '2025-11-18', 'Online', 'Completed', 'Bank Transfer');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (223, 9, NULL, '2026-06-11', 'Mobile App', 'Refunded', 'Cash');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (224, 40, 7.0, '2025-08-09', 'In-Store', 'Completed', 'USSD');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (225, 39, 8.0, '2025-07-12', 'In-Store', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (226, 6, 3.0, '2025-03-26', 'In-Store', 'Completed', 'Cash');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (227, 39, NULL, '2025-07-19', 'Mobile App', 'Completed', 'Cash');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (228, 7, NULL, '2026-05-27', 'Online', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (229, 7, NULL, '2026-04-13', 'Online', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (230, 40, 6.0, '2025-07-25', 'In-Store', 'Completed', 'Bank Transfer');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (231, 50, 2.0, '2026-03-04', 'In-Store', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (232, 27, NULL, '2025-03-30', 'Online', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (233, 44, NULL, '2025-11-20', 'Online', 'Completed', 'Bank Transfer');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (234, 39, 4.0, '2026-05-24', 'In-Store', 'Cancelled', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (235, 40, NULL, '2026-04-09', 'Mobile App', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (236, 50, 1.0, '2025-09-24', 'In-Store', 'Refunded', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (237, 7, 7.0, '2025-11-29', 'In-Store', 'Completed', 'Bank Transfer');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (238, 35, 2.0, '2025-10-31', 'In-Store', 'Completed', 'Bank Transfer');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (239, 38, NULL, '2025-04-10', 'Online', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (240, 23, NULL, '2026-01-26', 'Online', 'Refunded', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (241, 23, 5.0, '2026-04-07', 'In-Store', 'Completed', 'Bank Transfer');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (242, 40, 2.0, '2025-12-23', 'In-Store', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (243, 39, 1.0, '2025-11-27', 'In-Store', 'Completed', 'Cash');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (244, 49, NULL, '2026-03-19', 'Online', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (245, 9, NULL, '2026-02-19', 'Mobile App', 'Completed', 'Bank Transfer');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (246, 34, NULL, '2026-03-14', 'Mobile App', 'Completed', 'Cash');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (247, 18, NULL, '2025-04-28', 'Online', 'Completed', 'Cash');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (248, 40, 1.0, '2026-02-11', 'In-Store', 'Completed', 'Card');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (249, 35, 6.0, '2025-01-14', 'In-Store', 'Completed', 'Bank Transfer');
+
+INSERT INTO `SalesTransactions` (`TransactionID`, `CustomerID`, `StoreID`, `TransactionDate`, `SalesChannel`, `TransactionStatus`, `PaymentMethod`) VALUES (250, 16, 5.0, '2025-05-11', 'In-Store', 'Completed', 'Bank Transfer');
+
+CREATE TABLE `TransactionDetails` (
+  `TransactionDetailID` INT PRIMARY KEY,
+  `TransactionID` INT,
+  `ProductID` INT,
+  `Quantity` INT,
+  `UnitPrice` DECIMAL(12,2),
+  `DiscountAmount` DECIMAL(12,2),
+  FOREIGN KEY (TransactionID) REFERENCES SalesTransactions(TransactionID),
+  FOREIGN KEY (ProductID) REFERENCES Products(ProductID)
+) ENGINE=InnoDB;
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (1.0, 1.0, 3.0, 2.0, 53100.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (2.0, 1.0, 18.0, 2.0, 92000.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (3.0, 2.0, 8.0, 1.0, 62100.0, 3105.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (4.0, 2.0, 9.0, 3.0, 79200.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (5.0, 3.0, 36.0, 2.0, 93400.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (6.0, 3.0, 24.0, 3.0, 81000.0, 24300.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (7.0, 4.0, 13.0, 1.0, 63300.0, 3165.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (8.0, 4.0, 24.0, 1.0, 81000.0, 16200.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (9.0, 5.0, 12.0, 2.0, 75800.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (10.0, 5.0, 29.0, 1.0, 98200.0, 9820.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (11.0, 6.0, 24.0, 1.0, 81000.0, 4050.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (12.0, 6.0, 5.0, 2.0, 58800.0, 11760.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (13.0, 7.0, 19.0, 1.0, 77300.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (14.0, 7.0, 6.0, 2.0, 88500.0, 26550.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (15.0, 8.0, 18.0, 1.0, 92000.0, 4600.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (16.0, 8.0, 38.0, 2.0, 61000.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (17.0, 9.0, 30.0, 1.0, 96600.0, 14490.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (18.0, 9.0, 22.0, 2.0, 80400.0, 16080.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (19.0, 10.0, 18.0, 4.0, 92000.0, 55200.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (20.0, 10.0, 4.0, 1.0, 73400.0, 3670.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (21.0, 11.0, 8.0, 1.0, 62100.0, 6210.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (22.0, 11.0, 26.0, 2.0, 76700.0, 15340.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (23.0, 12.0, 36.0, 2.0, 93400.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (24.0, 12.0, 20.0, 1.0, 93900.0, 4695.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (25.0, 13.0, 36.0, 2.0, 93400.0, 9340.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (26.0, 13.0, 21.0, 1.0, 77500.0, 11625.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (27.0, 14.0, 40.0, 2.0, 94200.0, 18840.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (28.0, 14.0, 34.0, 1.0, 78400.0, 7840.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (29.0, 15.0, 24.0, 3.0, 81000.0, 12150.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (30.0, 15.0, 4.0, 1.0, 73400.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (31.0, 16.0, 28.0, 2.0, 70800.0, 14160.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (32.0, 16.0, 24.0, 2.0, 81000.0, 16200.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (33.0, 17.0, 20.0, 3.0, 93900.0, 42255.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (34.0, 17.0, 29.0, 1.0, 98200.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (35.0, 18.0, 31.0, 1.0, 92200.0, 18440.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (36.0, 18.0, 1.0, 1.0, 84100.0, 8410.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (37.0, 19.0, 33.0, 2.0, 56800.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (38.0, 19.0, 6.0, 1.0, 88500.0, 13275.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (39.0, 20.0, 18.0, 2.0, 92000.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (40.0, 20.0, 26.0, 1.0, 76700.0, 3835.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (41.0, 21.0, 36.0, 1.0, 93400.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (42.0, 21.0, 1.0, 4.0, 84100.0, 33640.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (43.0, 22.0, 10.0, 4.0, 74000.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (44.0, 22.0, 24.0, 2.0, 81000.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (45.0, 23.0, 39.0, 1.0, 92700.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (46.0, 23.0, 24.0, 1.0, 81000.0, 8100.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (47.0, 24.0, 4.0, 2.0, 73400.0, 29360.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (48.0, 24.0, 1.0, 2.0, 84100.0, 25230.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (49.0, 25.0, 15.0, 1.0, 77000.0, 7700.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (50.0, 25.0, 13.0, 2.0, 63300.0, 6330.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (51.0, 26.0, 18.0, 2.0, 92000.0, 9200.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (52.0, 26.0, 12.0, 1.0, 75800.0, 11370.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (53.0, 27.0, 4.0, 2.0, 73400.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (54.0, 27.0, 1.0, 1.0, 84100.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (55.0, 28.0, 1.0, 2.0, 84100.0, 25230.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (56.0, 28.0, 18.0, 2.0, 92000.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (57.0, 29.0, 18.0, 1.0, 92000.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (58.0, 29.0, 31.0, 2.0, 92200.0, 18440.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (59.0, 30.0, 7.0, 3.0, 78800.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (60.0, 30.0, 38.0, 1.0, 61000.0, 6100.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (61.0, 31.0, 18.0, 1.0, 92000.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (62.0, 31.0, 17.0, 1.0, 92000.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (63.0, 32.0, 10.0, 1.0, 74000.0, 14800.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (64.0, 32.0, 2.0, 1.0, 71800.0, 3590.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (65.0, 33.0, 15.0, 1.0, 77000.0, 3850.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (66.0, 33.0, 24.0, 1.0, 81000.0, 4050.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (67.0, 34.0, 7.0, 2.0, 78800.0, 7880.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (68.0, 34.0, 22.0, 1.0, 80400.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (69.0, 35.0, 31.0, 1.0, 92200.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (70.0, 35.0, 22.0, 2.0, 80400.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (71.0, 36.0, 34.0, 1.0, 78400.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (72.0, 36.0, 16.0, 2.0, 83100.0, 16620.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (73.0, 37.0, 18.0, 3.0, 92000.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (74.0, 37.0, 38.0, 1.0, 61000.0, 3050.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (75.0, 38.0, 34.0, 3.0, 78400.0, 35280.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (76.0, 38.0, 14.0, 2.0, 92400.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (77.0, 39.0, 37.0, 1.0, 78200.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (78.0, 39.0, 10.0, 1.0, 74000.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (79.0, 40.0, 31.0, 1.0, 92200.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (80.0, 40.0, 11.0, 3.0, 73900.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (81.0, 41.0, 38.0, 2.0, 61000.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (82.0, 41.0, 8.0, 1.0, 62100.0, 3105.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (83.0, 42.0, 36.0, 1.0, 93400.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (84.0, 42.0, 10.0, 1.0, 74000.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (85.0, 43.0, 7.0, 1.0, 78800.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (86.0, 43.0, 35.0, 2.0, 72800.0, 21840.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (87.0, 44.0, 31.0, 4.0, 92200.0, 36880.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (88.0, 44.0, 10.0, 2.0, 74000.0, 7400.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (89.0, 45.0, 24.0, 2.0, 81000.0, 8100.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (90.0, 45.0, 31.0, 2.0, 92200.0, 9220.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (91.0, 46.0, 1.0, 2.0, 84100.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (92.0, 46.0, 18.0, 2.0, 92000.0, 18400.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (93.0, 47.0, 5.0, 1.0, 58800.0, 5880.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (94.0, 47.0, 18.0, 3.0, 92000.0, 13800.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (95.0, 48.0, 24.0, 1.0, 81000.0, 8100.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (96.0, 48.0, 8.0, 1.0, 62100.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (97.0, 49.0, 16.0, 1.0, 83100.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (98.0, 49.0, 3.0, 2.0, 53100.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (99.0, 50.0, 37.0, 3.0, 78200.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (100.0, 50.0, 24.0, 1.0, 81000.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (101.0, 51.0, 10.0, 1.0, 74000.0, 14800.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (102.0, 51.0, 9.0, 4.0, 79200.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (103.0, 52.0, 13.0, 2.0, 63300.0, 18990.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (104.0, 52.0, 22.0, 1.0, 80400.0, 4020.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (105.0, 53.0, 4.0, 1.0, 73400.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (106.0, 53.0, 24.0, 1.0, 81000.0, 8100.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (107.0, 54.0, 13.0, 2.0, 63300.0, 18990.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (108.0, 54.0, 12.0, 2.0, 75800.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (109.0, 55.0, 10.0, 1.0, 74000.0, 3700.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (110.0, 55.0, 30.0, 1.0, 96600.0, 4830.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (111.0, 56.0, 7.0, 1.0, 78800.0, 7880.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (112.0, 56.0, 40.0, 1.0, 94200.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (113.0, 57.0, 29.0, 1.0, 98200.0, 4910.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (114.0, 57.0, 24.0, 1.0, 81000.0, 8100.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (115.0, 58.0, 35.0, 2.0, 72800.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (116.0, 58.0, 36.0, 1.0, 93400.0, 4670.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (117.0, 59.0, 18.0, 3.0, 92000.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (118.0, 59.0, 24.0, 2.0, 81000.0, 16200.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (119.0, 60.0, 19.0, 1.0, 77300.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (120.0, 60.0, 5.0, 1.0, 58800.0, 5880.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (121.0, 61.0, 30.0, 1.0, 96600.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (122.0, 61.0, 31.0, 1.0, 92200.0, 9220.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (123.0, 62.0, 24.0, 3.0, 81000.0, 36450.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (124.0, 62.0, 18.0, 2.0, 92000.0, 36800.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (125.0, 63.0, 24.0, 2.0, 81000.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (126.0, 63.0, 8.0, 3.0, 62100.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (127.0, 64.0, 33.0, 2.0, 56800.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (128.0, 64.0, 35.0, 3.0, 72800.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (129.0, 65.0, 3.0, 2.0, 53100.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (130.0, 65.0, 31.0, 3.0, 92200.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (131.0, 66.0, 37.0, 1.0, 78200.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (132.0, 66.0, 10.0, 1.0, 74000.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (133.0, 67.0, 5.0, 2.0, 58800.0, 5880.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (134.0, 67.0, 32.0, 1.0, 55200.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (135.0, 68.0, 3.0, 3.0, 53100.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (136.0, 68.0, 14.0, 2.0, 92400.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (137.0, 69.0, 32.0, 3.0, 55200.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (138.0, 69.0, 31.0, 1.0, 92200.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (139.0, 70.0, 9.0, 3.0, 79200.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (140.0, 70.0, 36.0, 1.0, 93400.0, 18680.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (141.0, 71.0, 4.0, 1.0, 73400.0, 3670.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (142.0, 71.0, 1.0, 1.0, 84100.0, 8410.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (143.0, 72.0, 26.0, 2.0, 76700.0, 23010.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (144.0, 72.0, 18.0, 1.0, 92000.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (145.0, 73.0, 34.0, 1.0, 78400.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (146.0, 73.0, 3.0, 1.0, 53100.0, 7965.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (147.0, 74.0, 24.0, 3.0, 81000.0, 36450.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (148.0, 74.0, 4.0, 1.0, 73400.0, 7340.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (149.0, 75.0, 24.0, 1.0, 81000.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (150.0, 75.0, 5.0, 1.0, 58800.0, 8820.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (151.0, 76.0, 3.0, 2.0, 53100.0, 10620.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (152.0, 76.0, 1.0, 1.0, 84100.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (153.0, 77.0, 15.0, 1.0, 77000.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (154.0, 77.0, 39.0, 1.0, 92700.0, 4635.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (155.0, 78.0, 33.0, 2.0, 56800.0, 11360.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (156.0, 78.0, 20.0, 1.0, 93900.0, 4695.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (157.0, 79.0, 30.0, 2.0, 96600.0, 9660.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (158.0, 79.0, 1.0, 2.0, 84100.0, 16820.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (159.0, 80.0, 31.0, 1.0, 92200.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (160.0, 80.0, 24.0, 1.0, 81000.0, 8100.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (161.0, 81.0, 32.0, 3.0, 55200.0, 8280.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (162.0, 81.0, 33.0, 2.0, 56800.0, 17040.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (163.0, 82.0, 25.0, 3.0, 78400.0, 11760.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (164.0, 82.0, 1.0, 1.0, 84100.0, 12615.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (165.0, 83.0, 14.0, 2.0, 92400.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (166.0, 83.0, 24.0, 3.0, 81000.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (167.0, 84.0, 13.0, 1.0, 63300.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (168.0, 84.0, 26.0, 1.0, 76700.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (169.0, 85.0, 33.0, 1.0, 56800.0, 8520.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (170.0, 85.0, 5.0, 1.0, 58800.0, 11760.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (171.0, 86.0, 34.0, 1.0, 78400.0, 11760.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (172.0, 86.0, 28.0, 3.0, 70800.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (173.0, 87.0, 24.0, 2.0, 81000.0, 8100.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (174.0, 87.0, 36.0, 4.0, 93400.0, 37360.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (175.0, 88.0, 31.0, 2.0, 92200.0, 18440.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (176.0, 88.0, 16.0, 2.0, 83100.0, 8310.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (177.0, 89.0, 29.0, 2.0, 98200.0, 29460.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (178.0, 89.0, 5.0, 2.0, 58800.0, 11760.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (179.0, 90.0, 1.0, 2.0, 84100.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (180.0, 90.0, 5.0, 4.0, 58800.0, 11760.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (181.0, 91.0, 24.0, 4.0, 81000.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (182.0, 91.0, 5.0, 2.0, 58800.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (183.0, 92.0, 5.0, 2.0, 58800.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (184.0, 92.0, 19.0, 3.0, 77300.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (185.0, 93.0, 6.0, 2.0, 88500.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (186.0, 93.0, 15.0, 1.0, 77000.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (187.0, 94.0, 5.0, 3.0, 58800.0, 8820.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (188.0, 94.0, 39.0, 2.0, 92700.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (189.0, 95.0, 1.0, 1.0, 84100.0, 8410.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (190.0, 95.0, 27.0, 2.0, 80600.0, 24180.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (191.0, 96.0, 8.0, 3.0, 62100.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (192.0, 96.0, 24.0, 1.0, 81000.0, 12150.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (193.0, 97.0, 31.0, 1.0, 92200.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (194.0, 97.0, 1.0, 2.0, 84100.0, 8410.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (195.0, 98.0, 18.0, 1.0, 92000.0, 9200.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (196.0, 98.0, 8.0, 2.0, 62100.0, 12420.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (197.0, 99.0, 29.0, 1.0, 98200.0, 14730.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (198.0, 99.0, 22.0, 1.0, 80400.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (199.0, 100.0, 22.0, 1.0, 80400.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (200.0, 100.0, 5.0, 2.0, 58800.0, 11760.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (201.0, 101.0, 24.0, 1.0, 81000.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (202.0, 101.0, 33.0, 3.0, 56800.0, 8520.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (203.0, 102.0, 10.0, 1.0, 74000.0, 3700.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (204.0, 102.0, 34.0, 2.0, 78400.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (205.0, 103.0, 36.0, 1.0, 93400.0, 9340.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (206.0, 103.0, 10.0, 1.0, 74000.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (207.0, 104.0, 36.0, 2.0, 93400.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (208.0, 104.0, 4.0, 2.0, 73400.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (209.0, 105.0, 18.0, 1.0, 92000.0, 4600.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (210.0, 105.0, 28.0, 1.0, 70800.0, 7080.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (211.0, 106.0, 1.0, 1.0, 84100.0, 8410.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (212.0, 106.0, 18.0, 3.0, 92000.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (213.0, 107.0, 10.0, 1.0, 74000.0, 3700.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (214.0, 107.0, 1.0, 1.0, 84100.0, 4205.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (215.0, 108.0, 15.0, 2.0, 77000.0, 23100.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (216.0, 108.0, 5.0, 1.0, 58800.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (217.0, 109.0, 4.0, 2.0, 73400.0, 14680.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (218.0, 109.0, 31.0, 1.0, 92200.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (219.0, 110.0, 38.0, 2.0, 61000.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (220.0, 110.0, 26.0, 1.0, 76700.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (221.0, 111.0, 10.0, 1.0, 74000.0, 3700.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (222.0, 111.0, 31.0, 1.0, 92200.0, 4610.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (223.0, 112.0, 24.0, 1.0, 81000.0, 8100.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (224.0, 112.0, 31.0, 3.0, 92200.0, 27660.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (225.0, 113.0, 22.0, 1.0, 80400.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (226.0, 113.0, 27.0, 1.0, 80600.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (227.0, 114.0, 7.0, 1.0, 78800.0, 15760.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (228.0, 114.0, 30.0, 2.0, 96600.0, 9660.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (229.0, 115.0, 9.0, 1.0, 79200.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (230.0, 115.0, 40.0, 2.0, 94200.0, 18840.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (231.0, 116.0, 5.0, 1.0, 58800.0, 8820.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (232.0, 116.0, 31.0, 2.0, 92200.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (233.0, 117.0, 32.0, 1.0, 55200.0, 5520.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (234.0, 117.0, 37.0, 1.0, 78200.0, 7820.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (235.0, 118.0, 19.0, 3.0, 77300.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (236.0, 118.0, 24.0, 2.0, 81000.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (237.0, 119.0, 11.0, 4.0, 73900.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (238.0, 119.0, 25.0, 2.0, 78400.0, 15680.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (239.0, 120.0, 10.0, 1.0, 74000.0, 11100.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (240.0, 120.0, 1.0, 1.0, 84100.0, 12615.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (241.0, 121.0, 18.0, 1.0, 92000.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (242.0, 121.0, 10.0, 1.0, 74000.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (243.0, 122.0, 2.0, 1.0, 71800.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (244.0, 122.0, 18.0, 4.0, 92000.0, 18400.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (245.0, 123.0, 6.0, 1.0, 88500.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (246.0, 123.0, 29.0, 1.0, 98200.0, 14730.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (247.0, 124.0, 5.0, 1.0, 58800.0, 2940.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (248.0, 124.0, 32.0, 1.0, 55200.0, 5520.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (249.0, 125.0, 20.0, 1.0, 93900.0, 9390.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (250.0, 125.0, 40.0, 1.0, 94200.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (251.0, 126.0, 1.0, 1.0, 84100.0, 8410.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (252.0, 126.0, 25.0, 3.0, 78400.0, 11760.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (253.0, 127.0, 2.0, 2.0, 71800.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (254.0, 127.0, 39.0, 2.0, 92700.0, 37080.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (255.0, 128.0, 13.0, 2.0, 63300.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (256.0, 128.0, 22.0, 1.0, 80400.0, 4020.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (257.0, 129.0, 37.0, 1.0, 78200.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (258.0, 129.0, 5.0, 2.0, 58800.0, 5880.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (259.0, 130.0, 1.0, 1.0, 84100.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (260.0, 130.0, 11.0, 2.0, 73900.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (261.0, 131.0, 18.0, 1.0, 92000.0, 13800.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (262.0, 131.0, 7.0, 1.0, 78800.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (263.0, 132.0, 10.0, 2.0, 74000.0, 22200.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (264.0, 132.0, 6.0, 4.0, 88500.0, 35400.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (265.0, 133.0, 7.0, 2.0, 78800.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (266.0, 133.0, 31.0, 1.0, 92200.0, 4610.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (267.0, 134.0, 26.0, 2.0, 76700.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (268.0, 134.0, 18.0, 1.0, 92000.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (269.0, 135.0, 18.0, 4.0, 92000.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (270.0, 135.0, 10.0, 1.0, 74000.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (271.0, 136.0, 4.0, 2.0, 73400.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (272.0, 136.0, 10.0, 2.0, 74000.0, 14800.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (273.0, 137.0, 6.0, 1.0, 88500.0, 4425.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (274.0, 137.0, 9.0, 2.0, 79200.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (275.0, 138.0, 18.0, 1.0, 92000.0, 13800.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (276.0, 138.0, 24.0, 1.0, 81000.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (277.0, 139.0, 7.0, 1.0, 78800.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (278.0, 139.0, 29.0, 1.0, 98200.0, 14730.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (279.0, 140.0, 38.0, 3.0, 61000.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (280.0, 140.0, 33.0, 1.0, 56800.0, 2840.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (281.0, 141.0, 1.0, 1.0, 84100.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (282.0, 141.0, 6.0, 1.0, 88500.0, 17700.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (283.0, 142.0, 24.0, 2.0, 81000.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (284.0, 142.0, 17.0, 1.0, 92000.0, 9200.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (285.0, 143.0, 31.0, 4.0, 92200.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (286.0, 143.0, 26.0, 2.0, 76700.0, 7670.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (287.0, 144.0, 38.0, 2.0, 61000.0, 12200.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (288.0, 144.0, 1.0, 2.0, 84100.0, 8410.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (289.0, 145.0, 2.0, 1.0, 71800.0, 3590.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (290.0, 145.0, 14.0, 2.0, 92400.0, 36960.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (291.0, 146.0, 10.0, 3.0, 74000.0, 33300.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (292.0, 146.0, 27.0, 1.0, 80600.0, 8060.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (293.0, 147.0, 18.0, 1.0, 92000.0, 9200.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (294.0, 147.0, 5.0, 1.0, 58800.0, 2940.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (295.0, 148.0, 40.0, 3.0, 94200.0, 42390.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (296.0, 148.0, 31.0, 2.0, 92200.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (297.0, 149.0, 18.0, 2.0, 92000.0, 9200.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (298.0, 149.0, 31.0, 2.0, 92200.0, 27660.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (299.0, 150.0, 33.0, 2.0, 56800.0, 11360.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (300.0, 150.0, 9.0, 4.0, 79200.0, 63360.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (301.0, 151.0, 40.0, 2.0, 94200.0, 9420.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (302.0, 151.0, 34.0, 1.0, 78400.0, 3920.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (303.0, 152.0, 16.0, 1.0, 83100.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (304.0, 152.0, 24.0, 1.0, 81000.0, 4050.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (305.0, 153.0, 1.0, 1.0, 84100.0, 4205.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (306.0, 153.0, 11.0, 1.0, 73900.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (307.0, 154.0, 32.0, 1.0, 55200.0, 8280.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (308.0, 154.0, 6.0, 2.0, 88500.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (309.0, 155.0, 30.0, 2.0, 96600.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (310.0, 155.0, 9.0, 2.0, 79200.0, 15840.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (311.0, 156.0, 31.0, 2.0, 92200.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (312.0, 156.0, 38.0, 2.0, 61000.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (313.0, 157.0, 28.0, 1.0, 70800.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (314.0, 157.0, 6.0, 1.0, 88500.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (315.0, 158.0, 6.0, 2.0, 88500.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (316.0, 158.0, 27.0, 2.0, 80600.0, 32240.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (317.0, 159.0, 18.0, 2.0, 92000.0, 9200.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (318.0, 159.0, 38.0, 1.0, 61000.0, 3050.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (319.0, 160.0, 24.0, 3.0, 81000.0, 12150.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (320.0, 160.0, 3.0, 3.0, 53100.0, 7965.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (321.0, 161.0, 18.0, 1.0, 92000.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (322.0, 161.0, 20.0, 1.0, 93900.0, 9390.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (323.0, 162.0, 31.0, 1.0, 92200.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (324.0, 162.0, 24.0, 2.0, 81000.0, 8100.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (325.0, 163.0, 31.0, 1.0, 92200.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (326.0, 163.0, 15.0, 1.0, 77000.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (327.0, 164.0, 8.0, 2.0, 62100.0, 24840.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (328.0, 164.0, 24.0, 2.0, 81000.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (329.0, 165.0, 17.0, 3.0, 92000.0, 41400.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (330.0, 165.0, 35.0, 1.0, 72800.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (331.0, 166.0, 1.0, 3.0, 84100.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (332.0, 166.0, 19.0, 1.0, 77300.0, 3865.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (333.0, 167.0, 11.0, 2.0, 73900.0, 14780.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (334.0, 167.0, 5.0, 2.0, 58800.0, 5880.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (335.0, 168.0, 4.0, 1.0, 73400.0, 3670.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (336.0, 168.0, 29.0, 2.0, 98200.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (337.0, 169.0, 39.0, 1.0, 92700.0, 4635.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (338.0, 169.0, 7.0, 3.0, 78800.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (339.0, 170.0, 31.0, 3.0, 92200.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (340.0, 170.0, 32.0, 1.0, 55200.0, 8280.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (341.0, 171.0, 18.0, 2.0, 92000.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (342.0, 171.0, 25.0, 3.0, 78400.0, 35280.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (343.0, 172.0, 11.0, 2.0, 73900.0, 14780.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (344.0, 172.0, 10.0, 1.0, 74000.0, 11100.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (345.0, 173.0, 2.0, 1.0, 71800.0, 3590.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (346.0, 173.0, 1.0, 3.0, 84100.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (347.0, 174.0, 19.0, 2.0, 77300.0, 23190.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (348.0, 174.0, 8.0, 3.0, 62100.0, 9315.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (349.0, 175.0, 18.0, 1.0, 92000.0, 9200.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (350.0, 175.0, 36.0, 1.0, 93400.0, 4670.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (351.0, 176.0, 30.0, 1.0, 96600.0, 4830.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (352.0, 176.0, 10.0, 1.0, 74000.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (353.0, 177.0, 39.0, 1.0, 92700.0, 9270.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (354.0, 177.0, 24.0, 1.0, 81000.0, 4050.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (355.0, 178.0, 37.0, 1.0, 78200.0, 3910.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (356.0, 178.0, 17.0, 2.0, 92000.0, 18400.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (357.0, 179.0, 24.0, 2.0, 81000.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (358.0, 179.0, 1.0, 1.0, 84100.0, 8410.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (359.0, 180.0, 14.0, 1.0, 92400.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (360.0, 180.0, 17.0, 1.0, 92000.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (361.0, 181.0, 4.0, 1.0, 73400.0, 3670.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (362.0, 181.0, 35.0, 2.0, 72800.0, 7280.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (363.0, 182.0, 19.0, 1.0, 77300.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (364.0, 182.0, 24.0, 3.0, 81000.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (365.0, 183.0, 7.0, 2.0, 78800.0, 23640.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (366.0, 183.0, 29.0, 2.0, 98200.0, 39280.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (367.0, 184.0, 10.0, 1.0, 74000.0, 11100.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (368.0, 184.0, 20.0, 2.0, 93900.0, 28170.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (369.0, 185.0, 7.0, 1.0, 78800.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (370.0, 185.0, 27.0, 2.0, 80600.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (371.0, 186.0, 20.0, 1.0, 93900.0, 14085.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (372.0, 186.0, 37.0, 1.0, 78200.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (373.0, 187.0, 36.0, 2.0, 93400.0, 9340.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (374.0, 187.0, 17.0, 1.0, 92000.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (375.0, 188.0, 29.0, 1.0, 98200.0, 9820.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (376.0, 188.0, 10.0, 2.0, 74000.0, 22200.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (377.0, 189.0, 7.0, 1.0, 78800.0, 7880.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (378.0, 189.0, 31.0, 1.0, 92200.0, 4610.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (379.0, 190.0, 5.0, 1.0, 58800.0, 5880.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (380.0, 190.0, 24.0, 1.0, 81000.0, 8100.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (381.0, 191.0, 21.0, 1.0, 77500.0, 3875.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (382.0, 191.0, 15.0, 3.0, 77000.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (383.0, 192.0, 1.0, 1.0, 84100.0, 12615.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (384.0, 192.0, 24.0, 1.0, 81000.0, 12150.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (385.0, 193.0, 28.0, 1.0, 70800.0, 10620.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (386.0, 193.0, 31.0, 2.0, 92200.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (387.0, 194.0, 31.0, 1.0, 92200.0, 13830.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (388.0, 194.0, 18.0, 2.0, 92000.0, 36800.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (389.0, 195.0, 1.0, 2.0, 84100.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (390.0, 195.0, 10.0, 3.0, 74000.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (391.0, 196.0, 5.0, 1.0, 58800.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (392.0, 196.0, 1.0, 1.0, 84100.0, 4205.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (393.0, 197.0, 24.0, 2.0, 81000.0, 16200.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (394.0, 197.0, 2.0, 1.0, 71800.0, 7180.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (395.0, 198.0, 27.0, 2.0, 80600.0, 8060.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (396.0, 198.0, 9.0, 2.0, 79200.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (397.0, 199.0, 27.0, 2.0, 80600.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (398.0, 199.0, 16.0, 1.0, 83100.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (399.0, 200.0, 10.0, 1.0, 74000.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (400.0, 200.0, 28.0, 1.0, 70800.0, 3540.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (401.0, 201.0, 4.0, 3.0, 73400.0, 44040.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (402.0, 201.0, 5.0, 4.0, 58800.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (403.0, 202.0, 3.0, 1.0, 53100.0, 2655.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (404.0, 202.0, 29.0, 1.0, 98200.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (405.0, 203.0, 18.0, 2.0, 92000.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (406.0, 203.0, 1.0, 4.0, 84100.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (407.0, 204.0, 14.0, 1.0, 92400.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (408.0, 204.0, 17.0, 1.0, 92000.0, 13800.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (409.0, 205.0, 1.0, 1.0, 84100.0, 4205.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (410.0, 205.0, 24.0, 1.0, 81000.0, 4050.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (411.0, 206.0, 40.0, 1.0, 94200.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (412.0, 206.0, 19.0, 1.0, 77300.0, 3865.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (413.0, 207.0, 27.0, 1.0, 80600.0, 8060.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (414.0, 207.0, 9.0, 1.0, 79200.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (415.0, 208.0, 25.0, 2.0, 78400.0, 31360.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (416.0, 208.0, 7.0, 1.0, 78800.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (417.0, 209.0, 31.0, 1.0, 92200.0, 9220.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (418.0, 209.0, 20.0, 2.0, 93900.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (419.0, 210.0, 38.0, 2.0, 61000.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (420.0, 210.0, 13.0, 2.0, 63300.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (421.0, 211.0, 28.0, 3.0, 70800.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (422.0, 211.0, 18.0, 1.0, 92000.0, 9200.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (423.0, 212.0, 23.0, 2.0, 81800.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (424.0, 212.0, 31.0, 1.0, 92200.0, 4610.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (425.0, 213.0, 36.0, 2.0, 93400.0, 9340.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (426.0, 213.0, 17.0, 1.0, 92000.0, 13800.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (427.0, 214.0, 3.0, 2.0, 53100.0, 10620.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (428.0, 214.0, 24.0, 2.0, 81000.0, 8100.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (429.0, 215.0, 17.0, 2.0, 92000.0, 9200.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (430.0, 215.0, 3.0, 1.0, 53100.0, 2655.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (431.0, 216.0, 1.0, 2.0, 84100.0, 8410.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (432.0, 216.0, 10.0, 1.0, 74000.0, 11100.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (433.0, 217.0, 1.0, 1.0, 84100.0, 8410.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (434.0, 217.0, 18.0, 1.0, 92000.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (435.0, 218.0, 18.0, 3.0, 92000.0, 27600.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (436.0, 218.0, 15.0, 3.0, 77000.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (437.0, 219.0, 24.0, 1.0, 81000.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (438.0, 219.0, 21.0, 2.0, 77500.0, 7750.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (439.0, 220.0, 6.0, 1.0, 88500.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (440.0, 220.0, 17.0, 2.0, 92000.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (441.0, 221.0, 26.0, 2.0, 76700.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (442.0, 221.0, 22.0, 1.0, 80400.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (443.0, 222.0, 10.0, 3.0, 74000.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (444.0, 222.0, 31.0, 1.0, 92200.0, 13830.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (445.0, 223.0, 29.0, 2.0, 98200.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (446.0, 223.0, 31.0, 1.0, 92200.0, 4610.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (447.0, 224.0, 23.0, 2.0, 81800.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (448.0, 224.0, 12.0, 1.0, 75800.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (449.0, 225.0, 2.0, 2.0, 71800.0, 7180.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (450.0, 225.0, 17.0, 2.0, 92000.0, 9200.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (451.0, 226.0, 12.0, 1.0, 75800.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (452.0, 226.0, 37.0, 1.0, 78200.0, 7820.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (453.0, 227.0, 23.0, 2.0, 81800.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (454.0, 227.0, 40.0, 1.0, 94200.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (455.0, 228.0, 2.0, 1.0, 71800.0, 3590.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (456.0, 228.0, 5.0, 1.0, 58800.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (457.0, 229.0, 10.0, 2.0, 74000.0, 29600.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (458.0, 229.0, 1.0, 3.0, 84100.0, 37845.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (459.0, 230.0, 5.0, 1.0, 58800.0, 11760.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (460.0, 230.0, 1.0, 2.0, 84100.0, 25230.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (461.0, 231.0, 30.0, 4.0, 96600.0, 77280.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (462.0, 231.0, 18.0, 1.0, 92000.0, 4600.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (463.0, 232.0, 1.0, 3.0, 84100.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (464.0, 232.0, 12.0, 3.0, 75800.0, 34110.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (465.0, 233.0, 8.0, 1.0, 62100.0, 6210.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (466.0, 233.0, 2.0, 2.0, 71800.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (467.0, 234.0, 2.0, 1.0, 71800.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (468.0, 234.0, 28.0, 2.0, 70800.0, 28320.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (469.0, 235.0, 25.0, 1.0, 78400.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (470.0, 235.0, 37.0, 2.0, 78200.0, 23460.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (471.0, 236.0, 5.0, 1.0, 58800.0, 2940.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (472.0, 236.0, 31.0, 1.0, 92200.0, 13830.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (473.0, 237.0, 18.0, 2.0, 92000.0, 9200.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (474.0, 237.0, 11.0, 3.0, 73900.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (475.0, 238.0, 18.0, 2.0, 92000.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (476.0, 238.0, 15.0, 1.0, 77000.0, 3850.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (477.0, 239.0, 23.0, 1.0, 81800.0, 12270.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (478.0, 239.0, 20.0, 1.0, 93900.0, 4695.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (479.0, 240.0, 5.0, 2.0, 58800.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (480.0, 240.0, 32.0, 4.0, 55200.0, 22080.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (481.0, 241.0, 37.0, 1.0, 78200.0, 3910.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (482.0, 241.0, 1.0, 1.0, 84100.0, 12615.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (483.0, 242.0, 24.0, 1.0, 81000.0, 12150.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (484.0, 242.0, 23.0, 1.0, 81800.0, 4090.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (485.0, 243.0, 30.0, 4.0, 96600.0, 57960.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (486.0, 243.0, 24.0, 4.0, 81000.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (487.0, 244.0, 31.0, 2.0, 92200.0, 18440.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (488.0, 244.0, 21.0, 2.0, 77500.0, 15500.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (489.0, 245.0, 31.0, 1.0, 92200.0, 9220.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (490.0, 245.0, 34.0, 3.0, 78400.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (491.0, 246.0, 5.0, 1.0, 58800.0, 5880.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (492.0, 246.0, 40.0, 1.0, 94200.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (493.0, 247.0, 31.0, 4.0, 92200.0, 36880.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (494.0, 247.0, 1.0, 1.0, 84100.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (495.0, 248.0, 24.0, 1.0, 81000.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (496.0, 248.0, 30.0, 3.0, 96600.0, 14490.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (497.0, 249.0, 18.0, 1.0, 92000.0, 0.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (498.0, 249.0, 17.0, 3.0, 92000.0, 13800.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (499.0, 250.0, 37.0, 3.0, 78200.0, 11730.0);
+
+INSERT INTO `TransactionDetails` (`TransactionDetailID`, `TransactionID`, `ProductID`, `Quantity`, `UnitPrice`, `DiscountAmount`) VALUES (500.0, 250.0, 13.0, 1.0, 63300.0, 0.0);
+
+CREATE TABLE `LoyaltyActivity` (
+  `LoyaltyActivityID` INT PRIMARY KEY,
+  `CustomerID` INT,
+  `TransactionID` INT,
+  `ActivityDate` DATE,
+  `ActivityType` VARCHAR(20),
+  `PointsEarned` INT,
+  `PointsRedeemed` INT,
+  FOREIGN KEY (CustomerID) REFERENCES Customers(CustomerID),
+  FOREIGN KEY (TransactionID) REFERENCES SalesTransactions(TransactionID)
+) ENGINE=InnoDB;
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (1, 1, 65, '2025-11-09', 'Earned', 3965, 0);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (2, 1, 166, '2026-02-01', 'Earned', 3965, 0);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (3, 1, 213, '2025-08-27', 'Redeemed', 0, 1189);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (4, 2, 38, '2026-01-13', 'Earned', 2873, 0);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (5, 2, 129, '2025-05-08', 'Redeemed', 0, 574);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (6, 3, 4, '2026-06-04', 'Earned', 19504, 0);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (7, 3, 9, '2026-04-14', 'Redeemed', 0, 3900);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (8, 4, 114, '2026-06-23', 'Earned', 1233, 0);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (9, 4, 114, '2026-06-23', 'Redeemed', 0, 246);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (10, 5, 94, '2025-10-14', 'Earned', 3267, 0);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (11, 5, 222, '2025-11-18', 'Redeemed', 0, 653);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (12, 6, 141, '2025-06-08', 'Earned', 2351, 0);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (13, 6, 163, '2025-02-09', 'Redeemed', 0, 470);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (14, 7, 10, '2026-02-26', 'Earned', 9299, 0);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (15, 7, 140, '2025-08-09', 'Redeemed', 0, 1859);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (16, 8, 206, '2025-08-13', 'Earned', 838, 0);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (17, 8, 206, '2025-08-13', 'Redeemed', 0, 167);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (18, 9, 6, '2026-02-06', 'Earned', 9948, 0);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (19, 9, 18, '2026-04-15', 'Earned', 9948, 0);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (20, 9, 33, '2026-05-10', 'Redeemed', 0, 2984);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (21, 10, 41, '2026-04-11', 'Earned', 7060, 0);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (22, 10, 54, '2026-05-06', 'Redeemed', 0, 1411);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (23, 11, 47, '2025-02-17', 'Earned', 2711, 0);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (24, 11, 102, '2026-04-06', 'Redeemed', 0, 542);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (25, 12, 44, '2026-05-14', 'Earned', 5749, 0);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (26, 12, 83, '2026-04-12', 'Redeemed', 0, 1149);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (27, 13, 28, '2025-12-24', 'Earned', 4318, 0);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (28, 13, 48, '2026-02-25', 'Redeemed', 0, 863);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (29, 14, 71, '2026-06-09', 'Earned', 3527, 0);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (30, 14, 81, '2026-01-17', 'Redeemed', 0, 705);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (31, 15, 135, '2026-01-13', 'Earned', 4161, 0);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (32, 15, 195, '2025-01-01', 'Redeemed', 0, 832);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (33, 16, 75, '2025-05-15', 'Earned', 2086, 0);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (34, 16, 250, '2025-05-11', 'Redeemed', 0, 417);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (35, 17, 8, '2025-01-17', 'Earned', 3170, 0);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (36, 17, 148, '2025-02-15', 'Redeemed', 0, 634);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (37, 18, 50, '2026-01-07', 'Earned', 6248, 0);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (38, 18, 89, '2025-01-14', 'Redeemed', 0, 1249);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (39, 19, 17, '2025-02-12', 'Earned', 8814, 0);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (40, 19, 36, '2026-01-27', 'Redeemed', 0, 1762);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (41, 20, 116, '2026-03-04', 'Earned', 1172, 0);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (42, 20, 116, '2026-03-04', 'Redeemed', 0, 234);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (43, 22, 5, '2025-05-08', 'Earned', 1200, 0);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (44, 22, 5, '2025-05-08', 'Redeemed', 0, 239);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (45, 23, 149, '2026-06-29', 'Earned', 3427, 0);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (46, 23, 156, '2026-03-21', 'Earned', 3427, 0);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (47, 23, 199, '2026-03-11', 'Redeemed', 0, 1028);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (48, 24, 11, '2026-04-26', 'Earned', 2814, 0);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (49, 24, 189, '2026-06-25', 'Redeemed', 0, 562);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (50, 25, 134, '2026-01-23', 'Earned', 2080, 0);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (51, 25, 204, '2026-06-30', 'Redeemed', 0, 416);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (52, 26, 15, '2026-05-04', 'Earned', 7525, 0);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (53, 26, 70, '2026-02-16', 'Redeemed', 0, 1505);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (54, 27, 232, '2025-03-30', 'Earned', 2228, 0);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (55, 27, 232, '2025-03-30', 'Redeemed', 0, 445);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (56, 28, 82, '2025-01-24', 'Earned', 1951, 0);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (57, 28, 85, '2025-07-25', 'Redeemed', 0, 390);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (58, 29, 184, '2026-01-09', 'Earned', 1113, 0);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (59, 29, 184, '2026-01-09', 'Redeemed', 0, 222);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (60, 30, 183, '2026-06-07', 'Earned', 1455, 0);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (61, 30, 183, '2026-06-07', 'Redeemed', 0, 291);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (62, 31, 176, '2026-06-24', 'Earned', 829, 0);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (63, 31, 176, '2026-06-24', 'Redeemed', 0, 165);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (64, 32, 24, '2026-03-06', 'Earned', 2224, 0);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (65, 32, 180, '2026-02-13', 'Redeemed', 0, 444);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (66, 33, 21, '2026-02-18', 'Earned', 7110, 0);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (67, 33, 61, '2025-12-18', 'Redeemed', 0, 1422);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (68, 34, 88, '2025-02-05', 'Earned', 6949, 0);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (69, 34, 106, '2025-02-15', 'Redeemed', 0, 1389);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (70, 35, 108, '2025-11-09', 'Earned', 8714, 0);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (71, 35, 113, '2026-03-15', 'Redeemed', 0, 1742);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (72, 36, 99, '2025-04-27', 'Earned', 3180, 0);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (73, 36, 107, '2025-01-07', 'Redeemed', 0, 635);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (74, 37, 22, '2025-01-17', 'Earned', 3886, 0);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (75, 37, 86, '2025-11-26', 'Earned', 3885, 0);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (76, 37, 136, '2026-02-27', 'Redeemed', 0, 1165);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (77, 38, 126, '2026-03-01', 'Earned', 5428, 0);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (78, 38, 165, '2025-07-19', 'Redeemed', 0, 1085);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (79, 39, 14, '2025-04-20', 'Earned', 6295, 0);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (80, 39, 31, '2026-04-10', 'Earned', 6295, 0);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (81, 39, 101, '2025-07-29', 'Redeemed', 0, 1888);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (82, 40, 20, '2025-05-28', 'Earned', 18008, 0);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (83, 40, 27, '2026-05-29', 'Redeemed', 0, 3601);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (84, 41, 25, '2026-05-06', 'Earned', 3257, 0);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (85, 41, 49, '2026-01-21', 'Redeemed', 0, 651);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (86, 42, 2, '2025-04-23', 'Earned', 4738, 0);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (87, 42, 103, '2025-12-17', 'Redeemed', 0, 947);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (88, 44, 13, '2025-10-27', 'Earned', 18753, 0);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (89, 44, 39, '2025-11-18', 'Redeemed', 0, 3750);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (90, 45, 198, '2026-01-12', 'Earned', 1558, 0);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (91, 45, 198, '2026-01-12', 'Redeemed', 0, 311);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (92, 47, 55, '2026-01-10', 'Earned', 2462, 0);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (93, 47, 153, '2026-06-06', 'Redeemed', 0, 492);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (94, 48, 212, '2026-06-12', 'Earned', 1256, 0);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (95, 48, 212, '2026-06-12', 'Redeemed', 0, 251);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (96, 49, 30, '2025-12-07', 'Earned', 4715, 0);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (97, 49, 73, '2026-03-12', 'Redeemed', 0, 942);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (98, 50, 3, '2025-08-04', 'Earned', 13888, 0);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (99, 50, 7, '2026-03-08', 'Earned', 13887, 0);
+
+INSERT INTO `LoyaltyActivity` (`LoyaltyActivityID`, `CustomerID`, `TransactionID`, `ActivityDate`, `ActivityType`, `PointsEarned`, `PointsRedeemed`) VALUES (100, 50, 32, '2025-08-25', 'Redeemed', 0, 4166);
