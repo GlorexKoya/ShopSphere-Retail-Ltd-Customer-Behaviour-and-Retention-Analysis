@@ -1,0 +1,263 @@
+-- How many completed transactions does ShopSphere have?
+SELECT COUNT(*) FROM salestransactions; -- The initial ones (250 records)
+
+SELECT COUNT(*) 
+FROM salestransactions
+WHERE TransactionStatus = 'Completed';  -- Only 205 records were completed
+
+SELECT COUNT(*)
+FROM salestransactions
+WHERE TransactionStatus = 'Refunded';  -- 23 transactions were refunded, but why?
+
+SELECT COUNT(*)
+FROM salestransactions
+WHERE transactionStatus = 'Cancelled';  -- 22 transactions were cancelled, why?
+
+
+-- A. OVERALL BUSINESS PERORMANCE
+-- 1. What does the overall performance of the business look like across completed transactions?
+WITH Overall_Performance AS (
+	SELECT st.TransactionID AS TransactionID,
+		SUM((td.Quantity * td.UnitPrice) - td.DiscountAmount) AS Total_Revenue
+	FROM salestransactions st
+	JOIN transactiondetails td
+		ON st.TransactionID = td.TransactionID
+	WHERE TransactionStatus = 'Completed'
+	GROUP BY st.TransactionID
+)
+SELECT SUM(Total_transaction_value) AS Total_Revenue,
+	COUNT(*) AS Total_Completed_transactions,
+	ROUND(AVG(Total_transaction_value), 2) AS Avg_Transaction_Value
+FROM Overall_Performance;
+-- Total Revenue is 52007585.00 Naira, Across 205 Completed transactions, With an average Revenue of 253695.54 per Transaction.
+
+
+-- B. SALES CHANNEL PERFORMANCE (Sales Channel Completed transactions vs Total Revenue)
+-- 2. Which sales channels generate the most completed transactions?
+SELECT SalesChannel, COUNT(*) AS No_completed_transactions
+FROM salestransactions
+WHERE transactionstatus = 'Completed'
+GROUP BY SalesChannel
+ORDER BY No_completed_transactions DESC;
+-- So, physical stores have the most completed transactions with a count of 84, followed by the Online Channel.
+-- While Mobile Applications has the least completed transactions with a count of 42.
+
+
+-- 3. WHich SalesChannel generated the most revenue?
+SELECT st.SalesChannel,
+	SUM((td.Quantity * td.UnitPrice) - td.DiscountAmount) AS Revenue
+FROM salestransactions st
+JOIN transactiondetails td
+	ON st.TransactionID = td.TransactionID
+WHERE st.TransactionStatus = 'Completed'
+GROUP BY st.SalesChannel
+ORDER BY Revenue DESC;
+-- So.. Physical Stores generated the most in Revenue with a total of 21.59 Million Naira, 
+-- followed by the Onlne store and then the Mobile App
+
+
+-- C. CUSTOMER PURCHASING BEHAVIOUR
+-- 5. What's the ratio of repeat customers to one-time customers?
+WITH Count_Table AS(
+SELECT CustomerID, COUNT(*) AS Successful_purchase_Count,
+	CASE WHEN COUNT(*) = 1 THEN 'One-time'
+    ELSE 'Repeat'
+END AS Customer_type
+FROM salestransactions
+WHERE TransactionStatus = 'Completed'
+GROUP BY CustomerID
+)
+SELECT Customer_type, COUNT(Customer_type) AS Count_of_CustomerType
+FROM Count_Table
+GROUP BY Customer_type;
+-- Shopsphere has 37 repeat customers and 10 One-time customers that completed their transactions.
+
+-- ARE THE CUSTOMERS THAT FREQUENTED THE SHOP THE MOST THE ONES THAT CONTRIBUTED THE MOST TO THE REVENUE? (6 VS 7)
+-- 6. Who are the top most purchasing customers? 
+SELECT st.CustomerID, c.FirstName, c.LastName,
+	COUNT(st.CustomerID) AS No_of_purchases
+FROM salestransactions st 
+JOIN customers c 
+	ON c.CustomerID = st.CustomerID
+WHERE st.TransactionStatus = 'Completed'
+GROUP BY st.CustomerID
+HAVING COUNT(st.CustomerID) >= 1
+ORDER BY No_of_purchases DESC
+LIMIT 5;
+-- Customer 40, Carritta Jouanot bought the highest which is 16, folowed by Lucina Dreinan and Annabela Newgrosh 
+-- with both having 15 total purchases
+
+
+-- 7. Customer spending analysis
+-- Which customers contributed the most to Shopsphere's Revenue (Which customers spent the most?)
+SELECT st.CustomerID, 
+	SUM((td.Quantity * td.UnitPrice) - td.DiscountAmount) AS Net_Sales
+FROM salestransactions st
+JOIN transactiondetails td
+	ON st.TransactionID = td.TransactionID
+WHERE st.TransactionStatus = 'Completed'
+GROUP BY st.CustomerID
+ORDER BY Net_Sales DESC
+LIMIT 5;
+-- Here, it is customer 50 that contibutes the most to ShopSphere's Revenue followed by customer 3, customer 44, 40 and 9.
+
+-- This shows that: the top 5 most frequent customers are also the top 5 highest-value customers
+-- However, the customer, Customer 40 who frequented the store the most, eventually came 4th in the top 5 highest-spendersing customers of the shop
+-- And the 2nd and 3rd most frequent buyers ended up generating more revenue in terms of buying more than the first by almost a million naira difference.
+-- Customer 40 ranked first in purchase frequency but fourth in spending. ; The second and third most frequent customers generated more spending than the first.
+-- This suggests that purchase frequency alone does not determine customer value. The amount spent per transaction also matters.
+
+
+-- D. PRODUCT PERFORMANCE AND BASKET ANALYSIS
+-- 8. Which products has the highest quantity sold across all completed transactions?
+SELECT P.ProductID, p.ProductName, 
+	SUM(td.Quantity) AS Total_quantity_sold
+FROM salestransactions st
+JOIN transactiondetails td
+	ON st.TransactionID = td.TransactionID
+JOIN products p 
+	ON p.ProductID = td.ProductID
+WHERE st.TransactionStatus = 'Completed'
+GROUP BY P.ProductID, p.ProductName
+ORDER BY Total_quantity_sold DESC
+LIMIT 10;
+-- Mini Projector has the highest quantity sold - 59, 
+-- followed by Kids' Gardening Tools Set - 56 and Gluten-Free Pancake Mix with a quantity sold of 51.
+
+-- 9. Which products generated the most revenue across all completed transactions?
+SELECT p.ProductID, p.ProductName, 
+	SUM((td.Quantity * td.UnitPrice) - td.DiscountAmount) AS Total_Revenue
+FROM salestransactions st
+JOIN transactiondetails td
+	ON st.TransactionID = td.TransactionID
+JOIN products p 
+	ON p.ProductID = td.ProductID
+WHERE st.TransactionStatus = 'Completed'
+GROUP BY P.ProductID, p.ProductName
+ORDER BY Total_Revenue DESC
+LIMIT 10;
+-- Kids' Gardening Tools Set contributeed the most to revenue with a total of N4,899,000.00, 
+-- followed by Mini Projector: 4,495,500.00 and Customixable Name Plate: 4,181,270.00.
+
+
+-- 10. Which products are purchased most frequently by customers?
+SELECT P.ProductID, p.ProductName, 
+	COUNT(td.ProductID) AS Product_frequency
+FROM salestransactions st
+JOIN transactiondetails td
+	ON st.TransactionID = td.TransactionID
+JOIN products p 
+	ON p.ProductID = td.ProductID
+WHERE st.TransactionStatus = 'Completed'
+GROUP BY P.ProductID, p.ProductName	
+ORDER BY Product_frequency DESC
+LIMIT 10;
+/*Therefore the most bought product is Mini Projector with a product count of 35, 
+followed by Kids' Gardening Tools Set and Gluten-Free Pancake Mix both with a product count of 29
+*/
+
+-- 11. Basket Analysis (In Units)
+-- How many products/items/units do customers buy per transaction?
+WITH BasketSize AS (
+    SELECT
+        st.TransactionID,
+        SUM(td.Quantity) AS Total_Units
+    FROM SalesTransactions st
+    JOIN TransactionDetails td
+        ON st.TransactionID = td.TransactionID
+    WHERE st.TransactionStatus = 'Completed'
+    GROUP BY st.TransactionID
+)
+SELECT
+    COUNT(*) AS Completed_Transactions,
+    ROUND(AVG(Total_Units), 2) AS Avg_Basket_Size
+FROM BasketSize;
+--  An average of 3.38 units was ordered per transaction.
+
+
+-- 12. Basket Analysis (Product Variety)
+-- How many unique products are bought per transaction.
+WITH Product_Variety AS (
+	SELECT st.TransactionID, 
+		COUNT(DISTINCT ProductID) AS Unique_products
+	FROM salestransactions st
+	JOIN transactiondetails td
+		ON st.TransactionID = td.TransactionID
+	WHERE TransactionStatus = 'Completed'
+    GROUP BY st.TransactionID
+)
+SELECT
+    COUNT(*) AS Completed_Transactions,
+    ROUND(AVG(Unique_products), 2) AS Avg_Unique_Products
+FROM Product_Variety;
+-- So we have an average of 2 unis per basket in 205 completed transactions
+
+
+-- 13. Cross-Selling products / product-bundling opprtunities
+-- We are looking for the most common product combinations in a single transaction
+WITH Cross_selling_products AS (
+    SELECT
+        td1.ProductID AS Product1_ID,
+        td2.ProductID AS Product2_ID
+    FROM TransactionDetails td1
+    JOIN TransactionDetails td2
+        ON td1.TransactionID = td2.TransactionID
+        AND td1.ProductID < td2.ProductID
+    JOIN SalesTransactions st
+        ON st.TransactionID = td1.TransactionID
+    WHERE st.TransactionStatus = 'Completed'
+)
+SELECT
+    p1.ProductName AS Product1,
+    p2.ProductName AS Product2,
+    COUNT(*) AS Times_Purchased_Together
+FROM Cross_selling_products csp
+JOIN Products p1
+    ON csp.Product1_ID = p1.ProductID
+JOIN Products p2
+    ON csp.Product2_ID = p2.ProductID
+GROUP BY csp.Product1_ID, csp.Product2_ID, p1.ProductName, p2.ProductName
+ORDER BY Times_Purchased_Together DESC
+LIMIT 10;
+
+-- So.. Gluten-Free Pancake Mix + Portable Solar Charger is the most frequently purchased product combination with a count 5
+-- Followed by Gluten-Free Pancake Mix + Kids' Gardening Tools Set with a count of 4
+-- And other combinations with a count of 3
+
+
+-- E. CUSTOMER RETENTION
+-- 14. WHich Customers are Inactive, Active and At Risk?
+WITH Customer_Purchases AS (
+	SELECT CustomerID, MIN(TransactionDate) AS First_Purchase_Date,
+						MAX(TransactionDate) AS Last_Purchase_Date,
+                        COUNT(TransactionDate) AS Total_Purchases
+	FROM SalesTransactions
+    WHERE TransactionStatus = 'Completed'
+    GROUP BY CustomerID
+),
+Analysis_Date AS (
+	SELECT MAX(TransactionDate) AS Reference_Date
+    FROM salestransactions
+)
+SELECT cp.CustomerID,
+		cp.First_Purchase_Date,
+        cp.Last_Purchase_Date,
+        cp.Total_Purchases,
+        
+DATEDIFF(ad.Reference_Date,
+		cp.Last_Purchase_Date) AS Days_Since_Last_Purchase,
+        
+	CASE 
+		WHEN DATEDIFF(ad.Reference_Date, cp.Last_Purchase_Date) <= 30 THEN 'Active'
+		WHEN DATEDIFF(ad.Reference_Date, cp.Last_Purchase_Date) <= 60 THEN 'At Risk'
+	ELSE 'Inactive'
+	END AS Customer_Status
+FROM Customer_purchases cp
+CROSS JOIN Analysis_Date ad
+ORDER BY Days_Since_Last_Purchase DESC;
+
+		
+
+
+
+
