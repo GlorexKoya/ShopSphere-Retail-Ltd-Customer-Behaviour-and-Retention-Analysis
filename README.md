@@ -17,9 +17,9 @@ The objective is to use the database and SQL analysis to help ShopSphere better 
 
 ## 📂 Project Resources
 
-- EER Diagram showing the relationships between tables: [View Diagram](YOUR_EER_DIAGRAM_LINK)
-- Full Database Creation Script: [View SQL Script](YOUR_DATABASE_SCRIPT_LINK)
-- Full Dataset Analysis Script: [View SQL Script](YOUR_ANALYSIS_SCRIPT_LINK)
+- EER Diagram showing the relationships between tables: [View Diagram](https://github.com/GlorexKoya/ShopSphere-Retail-Ltd-Customer-Behaviour-and-Retention-Analysis/blob/main/Shopsphere%20DataBase%20EER%20Diagram.png)
+- Full Database Creation Script: [View SQL Script](https://github.com/GlorexKoya/ShopSphere-Retail-Ltd-Customer-Behaviour-and-Retention-Analysis/blob/main/Shopsphere%20database%20creation)
+- Full Dataset Analysis Script: [View SQL Script](https://github.com/GlorexKoya/ShopSphere-Retail-Ltd-Customer-Behaviour-and-Retention-Analysis/blob/main/Shopsphere_project_analysis)
 
 ## 📊 Business Questions
 
